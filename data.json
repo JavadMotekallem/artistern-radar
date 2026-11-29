@@ -1,20 +1,117 @@
 {
- "generated_at": "2026-11-28T13:58:30.778827Z",
+ "generated_at": "2026-11-29T14:00:21.776236Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
   "feeds_configured": 21,
-  "feeds_with_items": 8,
-  "feeds_failed": 9,
-  "feeds_quiet": 4,
+  "feeds_with_items": 11,
+  "feeds_failed": 5,
+  "feeds_quiet": 5,
   "manual_sources": 42,
-  "items": 53
+  "items": 65
  },
  "categories": [
   {
    "name": "News & Market",
    "item_count": 32,
    "sources": [
+    {
+     "name": "ArtNews",
+     "site": "https://www.artnews.com/",
+     "feed_url": "https://www.artnews.com/feed/",
+     "lang": "en",
+     "newest_ts": 1795897274.0,
+     "items": [
+      {
+       "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
+       "link": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
+       "summary": "A 53.5-foot-tall inflatable version of Jeff Koons’s Rabbit (1986) made its return to the Macy’s Thanksgiving Day Parade, which was pushed back two days after a storm brought heavy rain and high winds to New York.",
+       "published": "2026-11-28T20:21:14Z",
+       "published_ts": 1795897274.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
+       "link": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
+       "summary": "Far from confronting the ideological premises of Orientalist representation, the exhibition seems to render them newly respectable.",
+       "published": "2026-11-28T10:00:00Z",
+       "published_ts": 1795860000.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
+       "link": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
+       "summary": "The \"Atonement\" gown will be auctioned live at Christie's in London on December 9, where it is estimated to fetch between $130,940 an $157,125.",
+       "published": "2026-11-27T23:42:27Z",
+       "published_ts": 1795822947.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026",
+       "link": "https://www.artnews.com/art-news/news/breakfast-with-artnews-morning-links-for-november-27-2026-1234808138/",
+       "summary": "Here's what we're reading this morning.",
+       "published": "2026-11-27T18:46:52Z",
+       "published_ts": 1795805212.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
+       "link": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
+       "summary": "Since 2022, at least 26 memorials dedicated to Gulag victims have disappeared.",
+       "published": "2026-11-27T18:35:57Z",
+       "published_ts": 1795804557.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
+       "link": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
+       "summary": "\"Gym. Fit with Art\" unfolds in galleries at Düsseldorf's Kunstpalast museum displaying historic and contemporary art.",
+       "published": "2026-11-27T18:23:54Z",
+       "published_ts": 1795803834.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Final Report Details Minor, But Visible Damage to the Bayeux Tapestry Following Trip to the British Museum",
+       "link": "https://www.artnews.com/art-news/news/report-details-minor-damage-bayeux-tapestry-following-journey-1234808106/",
+       "summary": "Experts reportedly stated that the overall condition of the nearly 1000-year-old tapestry remained “satisfactory,” but noted “two zones of fiber breakage,” among other issues.",
+       "published": "2026-11-27T16:21:49Z",
+       "published_ts": 1795796509.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Rachel Whiteread Has Designed the 2027 Brit Awards Trophy",
+       "link": "https://www.artnews.com/art-news/news/rachel-whiteread-designed-2027-brit-awards-trophy-1234808097/",
+       "summary": "The artist was the first woman to win the Turner Prize in 1993.",
+       "published": "2026-11-27T15:33:46Z",
+       "published_ts": 1795793626.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": true,
+       "needs_translation": false
+      }
+     ]
+    },
     {
      "name": "The Art Newspaper",
      "site": "https://www.theartnewspaper.com/",
@@ -113,96 +210,96 @@
      ]
     },
     {
-     "name": "ArtNews",
-     "site": "https://www.artnews.com/",
-     "feed_url": "https://www.artnews.com/feed/",
+     "name": "Ocula Magazine",
+     "site": "https://ocula.com/magazine/",
+     "feed_url": "https://ocula.com/magazine/feed/",
      "lang": "en",
-     "newest_ts": 1795860000.0,
+     "newest_ts": 1795863909.0,
      "items": [
       {
-       "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
-       "link": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
-       "summary": "Far from confronting the ideological premises of Orientalist representation, the exhibition seems to render them newly respectable.",
-       "published": "2026-11-28T10:00:00Z",
-       "published_ts": 1795860000.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
-      },
-      {
-       "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
-       "link": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
-       "summary": "The \"Atonement\" gown will be auctioned live at Christie's in London on December 9, where it is estimated to fetch between $130,940 an $157,125.",
-       "published": "2026-11-27T23:42:27Z",
-       "published_ts": 1795822947.0,
-       "source": "ArtNews",
+       "title": "Tiffany Sia Finds a New Way to Tell Cold War Stories",
+       "link": "https://ocula.com/magazine/conversations/tiffany-sia-overt-listening-kunsthalle-wien-2026/",
+       "summary": "Tiffany Sia’s exhibition in Vienna upends Cold War secrecy tropes and urges us to look at what’s in front of us. She talks to Zian Chen about her current exhibition, Overt Listening.",
+       "published": "2026-11-28T11:05:09Z",
+       "published_ts": 1795863909.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026",
-       "link": "https://www.artnews.com/art-news/news/breakfast-with-artnews-morning-links-for-november-27-2026-1234808138/",
-       "summary": "Here's what we're reading this morning.",
-       "published": "2026-11-27T18:46:52Z",
-       "published_ts": 1795805212.0,
-       "source": "ArtNews",
+       "title": "The Second Bukhara Biennale Goes in Search of Cultural Exchange",
+       "link": "https://ocula.com/magazine/art-news/second-bukhara-biennale-theme-artists-announcement/",
+       "summary": "The Uzbekistan exhibition returns in 2027 with works by Anish Kapoor and Koo Jeong A—and a focus on art that’s for living with, not just for visiting.",
+       "published": "2026-11-27T01:31:14Z",
+       "published_ts": 1795743074.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
-       "link": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
-       "summary": "Since 2022, at least 26 memorials dedicated to Gulag victims have disappeared.",
-       "published": "2026-11-27T18:35:57Z",
-       "published_ts": 1795804557.0,
-       "source": "ArtNews",
+       "title": "In Matthew Barney’s ‘River of Fundament’, Cultural Appropriation Is a Catalyst for Change",
+       "link": "https://ocula.com/magazine/opinion/matthew-barney-river-of-fundament-2026/",
+       "summary": "The film is a grandiloquent relic of the Obama years. It also holds lessons for the possibilities opened up by fantastical ideas of racial transposition.",
+       "published": "2026-11-26T18:00:05Z",
+       "published_ts": 1795716005.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
-       "link": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
-       "summary": "\"Gym. Fit with Art\" unfolds in galleries at Düsseldorf's Kunstpalast museum displaying historic and contemporary art.",
-       "published": "2026-11-27T18:23:54Z",
-       "published_ts": 1795803834.0,
-       "source": "ArtNews",
+       "title": "Venice Biennale Names Hoor Al Qasimi as 2028 Curator",
+       "link": "https://ocula.com/magazine/art-news/venice-biennale-names-hoor-al-qasimi-as-2028-/",
+       "summary": "The acclaimed curator and International Biennial Association president says she is “honoured to have been invited” to curate the 62nd edition of the Venice exhibition.",
+       "published": "2026-11-25T23:35:19Z",
+       "published_ts": 1795649719.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Final Report Details Minor, But Visible Damage to the Bayeux Tapestry Following Trip to the British Museum",
-       "link": "https://www.artnews.com/art-news/news/report-details-minor-damage-bayeux-tapestry-following-journey-1234808106/",
-       "summary": "Experts reportedly stated that the overall condition of the nearly 1000-year-old tapestry remained “satisfactory,” but noted “two zones of fiber breakage,” among other issues.",
-       "published": "2026-11-27T16:21:49Z",
-       "published_ts": 1795796509.0,
-       "source": "ArtNews",
+       "title": "Should Artists Ignore the Market in Favour of Pure Creation?",
+       "link": "https://ocula.com/magazine/opinion/should-artists-ignore-the-market-november-2026/",
+       "summary": "John Baldessari is often quoted as comparing an artist visiting an art fair to a child walking in on their parents having sex. But is it important for artists to be involved in how their work is valued, asks Phin Jennings?",
+       "published": "2026-11-25T22:09:00Z",
+       "published_ts": 1795644540.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Rachel Whiteread Has Designed the 2027 Brit Awards Trophy",
-       "link": "https://www.artnews.com/art-news/news/rachel-whiteread-designed-2027-brit-awards-trophy-1234808097/",
-       "summary": "The artist was the first woman to win the Turner Prize in 1993.",
-       "published": "2026-11-27T15:33:46Z",
-       "published_ts": 1795793626.0,
-       "source": "ArtNews",
+       "title": "Surrealism to Take Centre Stage at Tate Liverpool’s £30m Reopening",
+       "link": "https://ocula.com/magazine/art-news/surrealism-centre-stage-tate-liverpool-reopening/",
+       "summary": "The north‑of‑England gallery will reopen to the public next autumn with an exploration of the connections between theatre, dance, performance art and the Surrealist movement.",
+       "published": "2026-11-25T04:31:23Z",
+       "published_ts": 1795581083.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
-       "mena": true,
+       "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Carroll Dunham Calls His Filthy Formalism “Abstraction with a Hard-On”",
-       "link": "https://www.artnews.com/art-in-america/features/carroll-dunham-ica-miami-laurie-simmons-1234807999/",
-       "summary": "Ahead of his Miami retrospective, the artist and his allies help a skeptic understand his work.",
-       "published": "2026-11-27T10:00:00Z",
-       "published_ts": 1795773600.0,
-       "source": "ArtNews",
+       "title": "Venice Biennale Reveals Winners of ‘Bizarre’ Visitors’ Lion Awards",
+       "link": "https://ocula.com/magazine/art-news/venice-biennale-winners-bizarre-visitors-lions/",
+       "summary": "Biennale organisers have named the national pavilion of India and the American sculptor Nick Cave as prizewinners, despite the resignation of the original prize jury and the withdrawal of more than half the eligible artists.",
+       "published": "2026-11-25T01:04:00Z",
+       "published_ts": 1795568640.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Conflicting Forces of Japan’s Changing Art Scene",
+       "link": "https://ocula.com/magazine/opinion/art-week-tokyo-november-2026/",
+       "summary": "Art Week Tokyo and Art Collaboration Kyoto reflect the popularity of Japanese art but, asks Shanyu Zhong, where are the politics?",
+       "published": "2026-11-24T23:37:39Z",
+       "published_ts": 1795563459.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -305,103 +402,6 @@
        "needs_translation": false
       }
      ]
-    },
-    {
-     "name": "Ocula Magazine",
-     "site": "https://ocula.com/magazine/",
-     "feed_url": "https://ocula.com/magazine/feed/",
-     "lang": "en",
-     "newest_ts": 1795743074.0,
-     "items": [
-      {
-       "title": "The Second Bukhara Biennale Goes in Search of Cultural Exchange",
-       "link": "https://ocula.com/magazine/art-news/second-bukhara-biennale-theme-artists-announcement/",
-       "summary": "The Uzbekistan exhibition returns in 2027 with works by Anish Kapoor and Koo Jeong A—and a focus on art that’s for living with, not just for visiting.",
-       "published": "2026-11-27T01:31:14Z",
-       "published_ts": 1795743074.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "In Matthew Barney’s ‘River of Fundament’, Cultural Appropriation Is a Catalyst for Change",
-       "link": "https://ocula.com/magazine/opinion/matthew-barney-river-of-fundament-2026/",
-       "summary": "The film is a grandiloquent relic of the Obama years. It also holds lessons for the possibilities opened up by fantastical ideas of racial transposition.",
-       "published": "2026-11-26T18:00:05Z",
-       "published_ts": 1795716005.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Venice Biennale Names Hoor Al Qasimi as 2028 Curator",
-       "link": "https://ocula.com/magazine/art-news/venice-biennale-names-hoor-al-qasimi-as-2028-/",
-       "summary": "The acclaimed curator and International Biennial Association president says she is “honoured to have been invited” to curate the 62nd edition of the Venice exhibition.",
-       "published": "2026-11-25T23:35:19Z",
-       "published_ts": 1795649719.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Should Artists Ignore the Market in Favour of Pure Creation?",
-       "link": "https://ocula.com/magazine/opinion/should-artists-ignore-the-market-november-2026/",
-       "summary": "John Baldessari is often quoted as comparing an artist visiting an art fair to a child walking in on their parents having sex. But is it important for artists to be involved in how their work is valued, asks Phin Jennings?",
-       "published": "2026-11-25T22:09:00Z",
-       "published_ts": 1795644540.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Surrealism to Take Centre Stage at Tate Liverpool’s £30m Reopening",
-       "link": "https://ocula.com/magazine/art-news/surrealism-centre-stage-tate-liverpool-reopening/",
-       "summary": "The north‑of‑England gallery will reopen to the public next autumn with an exploration of the connections between theatre, dance, performance art and the Surrealist movement.",
-       "published": "2026-11-25T04:31:23Z",
-       "published_ts": 1795581083.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Venice Biennale Reveals Winners of ‘Bizarre’ Visitors’ Lion Awards",
-       "link": "https://ocula.com/magazine/art-news/venice-biennale-winners-bizarre-visitors-lions/",
-       "summary": "Biennale organisers have named the national pavilion of India and the American sculptor Nick Cave as prizewinners, despite the resignation of the original prize jury and the withdrawal of more than half the eligible artists.",
-       "published": "2026-11-25T01:04:00Z",
-       "published_ts": 1795568640.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The Conflicting Forces of Japan’s Changing Art Scene",
-       "link": "https://ocula.com/magazine/opinion/art-week-tokyo-november-2026/",
-       "summary": "Art Week Tokyo and Art Collaboration Kyoto reflect the popularity of Japanese art but, asks Shanyu Zhong, where are the politics?",
-       "published": "2026-11-24T23:37:39Z",
-       "published_ts": 1795563459.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Elmgreen & Dragset Unveil an Apocalyptic Oval Office",
-       "link": "https://ocula.com/magazine/art-news/elmgreen-and-dragset-oval-office-pace-trump/",
-       "summary": "Hot on the heels of President Trump declaring the Oval Office a “national monument”, the Scandi duo is exhibiting a bisected, weathered‑steel reinterpretation of the space in New York City.",
-       "published": "2026-11-24T03:05:00Z",
-       "published_ts": 1795489500.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      }
-     ]
     }
    ],
    "quiet_sources": [],
@@ -422,8 +422,105 @@
   },
   {
    "name": "MENA Magazines",
-   "item_count": 12,
+   "item_count": 20,
    "sources": [
+    {
+     "name": "Selections Arts",
+     "site": "https://selectionsarts.com/",
+     "feed_url": "https://selectionsarts.com/feed/",
+     "lang": "en",
+     "newest_ts": 1795710470.0,
+     "items": [
+      {
+       "title": "The Insider’s Brief: N°728 | 26 November – 2 December 2026",
+       "link": "https://selectionsarts.com/the-insiders-brief/?utm_source=rss&utm_medium=rss&utm_campaign=the-insiders-brief",
+       "summary": "LEBANON Curated by Dr. Basel Dalloul, In Other Hands opens on 28 November at the Dalloul Art Foundation in Koreitem and the Dalloul Artist Collective in the Stone Garden building. Presented in dialogue with Fragmenta N°2 – Qamīs, a regional…",
+       "published": "2026-11-26T16:27:50Z",
+       "published_ts": 1795710470.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "Serwan Baran: 36th Parallel – The Human Cost of a Divided Land",
+       "link": "https://selectionsarts.com/serwan-baran-36th-parallel-the-human-cost-of-a-divided-land/?utm_source=rss&utm_medium=rss&utm_campaign=serwan-baran-36th-parallel-the-human-cost-of-a-divided-land",
+       "summary": "A soldier stands before us, but there is little of the triumph usually associated with the military figure. In Serwan Baran‘s paintings, uniforms and gestures of authority rarely hold their expected power. Bodies appear burdened by the histories they carry,…",
+       "published": "2026-11-23T10:51:02Z",
+       "published_ts": 1795431062.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Insider’s Brief: N°727 | 19 November – 25 November 2026",
+       "link": "https://selectionsarts.com/the-insiders-brief-n727-19-november-25-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-insiders-brief-n727-19-november-25-november-2026",
+       "summary": "LEBANON In Beirut, exhibitions often find their way into the present through unexpected routes. Some return to the past, searching for the stories that have shaped the country; others turn towards the intimacy of everyday life, finding meaning in details…",
+       "published": "2026-11-20T11:47:26Z",
+       "published_ts": 1795175246.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "The Window in Alserkal: Digital Art Beyond the Screen",
+       "link": "https://selectionsarts.com/the-window-in-alserkal-digital-art-beyond-the-screen/?utm_source=rss&utm_medium=rss&utm_campaign=the-window-in-alserkal-digital-art-beyond-the-screen",
+       "summary": "Artificial intelligence learns from the images we leave behind. What happens when artists ask it to revisit the histories, identities and ideas those images contain? At Dubai’s Alserkal Avenue, eight artists explore that question through works that range from synthetic…",
+       "published": "2026-11-16T14:22:08Z",
+       "published_ts": 1794838928.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "The Insider’s Brief: N°726 | 12 November – 18 November 2026",
+       "link": "https://selectionsarts.com/the-insiders-brief-n726-12-november-18-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-insiders-brief-n726-12-november-18-november-2026",
+       "summary": "LEBANON A new crop of exhibitions considers Lebanon’s overlapping crises through the physical infrastructure of everyday life, from subterranean fault lines to rooftop water tanks. At Beit Beirut, French-Lebanese photographer and installation artist Catherine Cattaruzza presents I Am Folding the…",
+       "published": "2026-11-14T11:30:02Z",
+       "published_ts": 1794655802.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "The Insider’s Brief: N°725 | 6 November – 13 November 2026",
+       "link": "https://selectionsarts.com/the-insiders-brief-n725-6-november-13-november-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-insiders-brief-n725-6-november-13-november-2026",
+       "summary": "LEBANON Beirut’s autumn season probes transformation, from fluid paint to the afterlife of discarded objects. Across the city’s galleries and cultural spaces, memory, architecture, material experimentation and collective experience become starting points for distinct artistic approaches, each offering a different…",
+       "published": "2026-11-09T10:20:48Z",
+       "published_ts": 1794219648.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "Témoins du Vent (Wind Witnesses) at Galerie Nadine Fattouh",
+       "link": "https://selectionsarts.com/temoins-du-vent-wind-witnesses-at-galerie-nadine-fattouh/?utm_source=rss&utm_medium=rss&utm_campaign=temoins-du-vent-wind-witnesses-at-galerie-nadine-fattouh",
+       "summary": "Laila Muraywid, I Haven´t Told My Garden Yet That Birds Are Not Coming Home, 2021, pastel 50x65cm, Photo credit Jean Louis Losi In a city defined by dense concrete and monumental history, looking up to catch a flock of wild…",
+       "published": "2026-09-22T19:22:28Z",
+       "published_ts": 1790104948.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Insider’s Brief: N°724 | 15 August – 27 August 2026",
+       "link": "https://selectionsarts.com/the-insiders-brief-n724-15-august-27-august-2026/?utm_source=rss&utm_medium=rss&utm_campaign=the-insiders-brief-n724-15-august-27-august-2026",
+       "summary": "LEBANON After eight years, Khalil Rabah returns to Lebanon with a two-part solo exhibition Some Other Things Ruled It (27 August – 30 December, 2026) at Sfeir Semler Gallery’s Karantina and Downtown spaces. The Karantina presentation revisits and expands Transition,…",
+       "published": "2026-08-27T07:38:06Z",
+       "published_ts": 1787816286.0,
+       "source": "Selections Arts",
+       "category": "MENA Magazines",
+       "mena": true,
+       "needs_translation": false
+      }
+     ]
+    },
     {
      "name": "Canvas",
      "site": "https://canvasonline.com/",
@@ -600,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1885,
+     "age_days": 1886,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -611,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1885
+      "age_days": 1886
      }
     }
    ],
@@ -667,7 +764,26 @@
      ]
     }
    ],
-   "quiet_sources": [],
+   "quiet_sources": [
+    {
+     "name": "1-54 Contemporary African Art Fair",
+     "site": "https://www.1-54.com/",
+     "lang": "en",
+     "age_days": 183,
+     "item": {
+      "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
+      "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
+      "summary": "I began collecting roughly twenty years ago, shortly after relocating from Hong Kong to London. At the time, it was less a defined practice than an extension of how I spent my time: weekends in South Kensington, moving between museums …",
+      "published": "2026-05-29T19:04:49Z",
+      "published_ts": 1780081489.0,
+      "source": "1-54 Contemporary African Art Fair",
+      "category": "North African Art",
+      "mena": false,
+      "needs_translation": false,
+      "age_days": 183
+     }
+    }
+   ],
    "manual_sources": [
     {
      "name": "L'Atelier 21",
@@ -734,7 +850,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 262,
+     "age_days": 263,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -745,14 +861,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 262
+      "age_days": 263
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1040,
+     "age_days": 1041,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -763,7 +879,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1040
+      "age_days": 1041
      }
     }
    ],
@@ -903,7 +1019,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2046,
+     "age_days": 2047,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -914,7 +1030,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2046
+      "age_days": 2047
      }
     }
    ],
@@ -959,8 +1075,71 @@
   },
   {
    "name": "Foundations, Research & Archives",
-   "item_count": 0,
-   "sources": [],
+   "item_count": 4,
+   "sources": [
+    {
+     "name": "Delfina Foundation",
+     "site": "https://www.delfinafoundation.com/",
+     "feed_url": "https://www.delfinafoundation.com/feed/",
+     "lang": "en",
+     "newest_ts": 1791809279.0,
+     "items": [
+      {
+       "title": "Frieze Week 2026: Alumni in and Beyond the Fair",
+       "link": "https://www.delfinafoundation.com/frieze-week-2026-alumni-in-and-beyond-the-fair/",
+       "summary": "Whether at the fair or out and about in London, this Frieze Week you’ll spot numerous alumni across the city",
+       "published": "2026-10-12T12:47:59Z",
+       "published_ts": 1791809279.0,
+       "source": "Delfina Foundation",
+       "category": "Foundations, Research & Archives",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Delfina Alumni Updates: September Highlights",
+       "link": "https://www.delfinafoundation.com/delfina-alumni-updates-september-highlights/",
+       "summary": "From major museum exhibitions and international biennials to new commissions, solo presentations and experimental projects, Delfina alumni continue to be active across the international art world. Here, we take a look at what some of them are up to across the globe, from Gwangju to Barcelona. Busan Biennial South…",
+       "published": "2026-09-14T12:12:54Z",
+       "published_ts": 1789387974.0,
+       "source": "Delfina Foundation",
+       "category": "Foundations, Research & Archives",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Jorge M. Pérez Collection, El Espacio 23 and Delfina Foundation Announce Selected Artists for International Residency Programme",
+       "link": "https://www.delfinafoundation.com/the-jorge-m-perez-collection-el-espacio-23-and-delfina-foundation-announce-selected-artists-for-international-residency-program/",
+       "summary": "Hellen Ascoli and José Morbán to Participate in fully funded London residencies designed to foster artistic development and cross-cultural exchange. The Jorge M. Pérez Collection and El Espacio 23 , in partnership with Delfina Foundation , are pleased to announce the selection of artists Hellen Ascoli and José Morbán…",
+       "published": "2026-07-08T15:13:29Z",
+       "published_ts": 1783523609.0,
+       "source": "Delfina Foundation",
+       "category": "Foundations, Research & Archives",
+       "mena": false,
+       "needs_translation": false
+      }
+     ]
+    },
+    {
+     "name": "AMCA",
+     "site": "https://amcainternational.org/",
+     "feed_url": "https://amcainternational.org/feed/",
+     "lang": "en",
+     "newest_ts": 1791368956.0,
+     "items": [
+      {
+       "title": "CFP: THE 2027 RHONDA A. SAAD PRIZE FOR BEST PAPER IN MODERN AND CONTEMPORARY ARAB ART",
+       "link": "https://amcainternational.org/cfp-the-2027-rhonda-a-saad-prize-for-best-paper-in-modern-and-contemporary-arab-art/",
+       "summary": "AMCA is currently accepting submissions for the 2027 Rhonda A. Saad Prize for Best Paper in Modern and Contemporary Arab Art.",
+       "published": "2026-10-07T10:29:16Z",
+       "published_ts": 1791368956.0,
+       "source": "AMCA",
+       "category": "Foundations, Research & Archives",
+       "mena": true,
+       "needs_translation": false
+      }
+     ]
+    }
+   ],
    "quiet_sources": [],
    "manual_sources": [
     {
@@ -1086,13 +1265,6 @@
    "error": "HTTP 404 Not Found"
   },
   {
-   "source": "Selections Arts",
-   "category": "MENA Magazines",
-   "url": "https://selectionsarts.com/feed/",
-   "stage": "fetch",
-   "error": "HTTP 415 Unsupported Media Type"
-  },
-  {
    "source": "The Markaz Review",
    "category": "MENA Magazines",
    "url": "https://themarkaz.org/feed/",
@@ -1125,22 +1297,23 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1885 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1886 days old",
    "severity": "info"
   },
   {
    "source": "1-54 Contemporary African Art Fair",
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
-   "stage": "fetch",
-   "error": "HTTP 415 Unsupported Media Type"
+   "stage": "window",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 183 days old",
+   "severity": "info"
   },
   {
    "source": "Institut du Monde Arabe",
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1040 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1041 days old",
    "severity": "info"
   },
   {
@@ -1148,7 +1321,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 262 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 263 days old",
    "severity": "info"
   },
   {
@@ -1156,22 +1329,8 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2046 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2047 days old",
    "severity": "info"
-  },
-  {
-   "source": "Delfina Foundation",
-   "category": "Foundations, Research & Archives",
-   "url": "https://www.delfinafoundation.com/feed/",
-   "stage": "fetch",
-   "error": "HTTP 415 Unsupported Media Type"
-  },
-  {
-   "source": "AMCA",
-   "category": "Foundations, Research & Archives",
-   "url": "https://amcainternational.org/feed/",
-   "stage": "fetch",
-   "error": "HTTP 415 Unsupported Media Type"
   }
  ],
  "stats": [
@@ -1208,8 +1367,8 @@
   {
    "source": "Selections Arts",
    "category": "MENA Magazines",
-   "fetched": 0,
-   "kept": 0
+   "fetched": 10,
+   "kept": 8
   },
   {
    "source": "Canvas",
@@ -1256,7 +1415,7 @@
   {
    "source": "1-54 Contemporary African Art Fair",
    "category": "North African Art",
-   "fetched": 0,
+   "fetched": 10,
    "kept": 0
   },
   {
@@ -1286,14 +1445,14 @@
   {
    "source": "Delfina Foundation",
    "category": "Foundations, Research & Archives",
-   "fetched": 0,
-   "kept": 0
+   "fetched": 10,
+   "kept": 3
   },
   {
    "source": "AMCA",
    "category": "Foundations, Research & Archives",
-   "fetched": 0,
-   "kept": 0
+   "fetched": 1,
+   "kept": 1
   },
   {
    "source": "Ottoman History Podcast",
