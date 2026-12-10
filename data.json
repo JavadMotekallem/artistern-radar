@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:44:34.735996Z",
+ "generated_at": "2026-12-10T20:40:39.467753Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -16,98 +16,98 @@
    "item_count": 32,
    "sources": [
     {
-     "name": "ArtNews",
-     "site": "https://www.artnews.com/",
-     "feed_url": "https://www.artnews.com/feed/",
+     "name": "The Art Newspaper",
+     "site": "https://www.theartnewspaper.com/",
+     "feed_url": "https://www.theartnewspaper.com/rss.xml",
      "lang": "en",
-     "newest_ts": 1796839588.0,
+     "newest_ts": 1796934603.0,
      "items": [
       {
-       "title": "Munich’s Pinakothek Hangs an Empty Frame Where a Contested Picasso Painting Should Be",
-       "link": "https://www.artnews.com/art-news/news/pinakothek-munich-picasso-madame-soler-1234810102/",
-       "summary": "The portrait has been a source of controversy over disputed ownership claims for years.",
-       "published": "2026-12-09T18:06:28Z",
-       "published_ts": 1796839588.0,
-       "source": "ArtNews",
+       "title": "Simeon Barclay wins 2026 Turner Prize",
+       "link": "https://www.theartnewspaper.com/2026/12/10/simeon-barclay-wins-turner-prize",
+       "summary": "The artist’s prize-winning work, “The Ruin”, began as a performance project that he adapted as a video installation at Middlesbrough Institute of Modern Art for the Turner Prize show",
+       "published": "2026-12-10T20:30:03Z",
+       "published_ts": 1796934603.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Marine Le Pen Vows to Remove New Stained-Glass Windows in Notre-Dame if Elected President",
-       "link": "https://www.artnews.com/art-news/news/marine-le-pen-restore-19th-century-original-stained-glass-notre-dame-1234810063/",
-       "summary": "The far-right French presidential candidate's promise marks a new, more divisive political turn in the debate over contemporary stained-glass windows newly installed in Notre-Dame de Paris.",
-       "published": "2026-12-09T18:03:20Z",
-       "published_ts": 1796839400.0,
-       "source": "ArtNews",
+       "title": "Comment | If you think you know what AI art looks like, look again",
+       "link": "https://www.theartnewspaper.com/2026/12/10/dataland-artists-in-residence-exhibition-plus-ultra-artificial-intelligence",
+       "summary": "New Dataland exhibition in Los Angeles goes beyond familiar aesthetics—and tech-bro culture",
+       "published": "2026-12-10T18:19:49Z",
+       "published_ts": 1796926789.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Princess Diana’s Little Black ‘Revenge’ Dress Fetches $7.2 M. at Sotheby’s, Record for Any Fashion Garment",
-       "link": "https://www.artnews.com/art-news/market/princess-diana-revenge-dress-sothebys-record-fashion-1234810113/",
-       "summary": "The previous high for a Diana-worn garment was $1.1 million.",
-       "published": "2026-12-09T17:58:16Z",
-       "published_ts": 1796839096.0,
-       "source": "ArtNews",
+       "title": "Marked improvement for London Old Master sales at Christie's and Sotheby's",
+       "link": "https://www.theartnewspaper.com/2026/12/10/marked-improvement-for-london-old-master-sales-at-christies-and-sothebys",
+       "summary": "Despite the season's top lot, Turner's Rome, from Mount Aventine, falling short of expectations, both sales were significant increases on last year's equivalent auctions",
+       "published": "2026-12-10T18:12:06Z",
+       "published_ts": 1796926326.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Jean-Michel Basquiat Biopic ‘Samo Lives’ Lands at Indie Film Studio Neon",
-       "link": "https://www.artnews.com/art-news/news/jean-michel-basquiat-biopic-samo-lives-neon-1234810100/",
-       "summary": "Julius Onah’s film captures the famed painter, played by Kelvin Harrison Jr., rising through the 1980s New York City art scene from street artist to global fame.",
-       "published": "2026-12-09T16:57:17Z",
-       "published_ts": 1796835437.0,
-       "source": "ArtNews",
+       "title": "New Basquiat documentary feeds into the artist’s larger-than-life mythology",
+       "link": "https://www.theartnewspaper.com/2026/12/10/jean-michel-basquiat-documentary-netflix-review",
+       "summary": "Out on Netflix this weekend, \"Jean-Michel Basquiat\" offers a look at how posthumous acclaim can reshape an artist's life story",
+       "published": "2026-12-10T17:48:47Z",
+       "published_ts": 1796924927.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Mark Leckey Chosen as Great Britain’s Representative at the 2028 Venice Biennale",
-       "link": "https://www.artnews.com/art-news/news/mark-leckey-british-pavilion-2028-venice-biennale-1234810078/",
-       "summary": "In 2008, the artist was the recipient of the Turner Prize and he also participated in the 55th Venice Biennale in 2013.",
-       "published": "2026-12-09T15:55:59Z",
-       "published_ts": 1796831759.0,
-       "source": "ArtNews",
+       "title": "Pieces of lost 17th-century painted ceiling, uncovered during house restoration, to go on show in Geneva",
+       "link": "https://www.theartnewspaper.com/2026/12/10/lost-16th-century-painted-ceiling-uncovered-during-house-restoration-to-go-on-show-in-geneva",
+       "summary": "The work is the only of its kind known to survive in Geneva, according to a conservator who oversaw the restoration",
+       "published": "2026-12-10T15:57:12Z",
+       "published_ts": 1796918232.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Your Winter Guide: 19 Art World Highlights Not to Miss",
-       "link": "https://www.artnews.com/list/art-in-america/columns/winter-guide-art-world-datebook-1234809732/",
-       "summary": "See a survey of essential openings and other kinds of offerings in the art world.",
-       "published": "2026-12-09T15:39:35Z",
-       "published_ts": 1796830775.0,
-       "source": "ArtNews",
+       "title": "Two new artists enter the collection of London’s National Gallery with Christmas acquisitions",
+       "link": "https://www.theartnewspaper.com/2026/12/10/two-new-artists-enter-collection-londons-national-gallery-with-christmas-acquisitions",
+       "summary": "A half-moon painting of Christ by Italian mannerist Camillo Procaccini and a Rome landscape by Dutch painter Isaac de Moucheron",
+       "published": "2026-12-10T12:10:48Z",
+       "published_ts": 1796904648.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "The Pollock-Krasner Foundation’s 2026 Grants, Totaling $2.5 M., Recognize Judith Bernstein and Taryn Simon with Namesake Awards",
-       "link": "https://www.artnews.com/art-news/news/the-pollock-krasner-foundations-2026-grants-totaling-2-5-m-recognize-judith-bernstein-and-taryn-simon-with-namesake-awards-1234809595/",
-       "summary": "The Lee Krasner Award brings a $100,000 purse, and the Pollock Prize brings $50,000.",
-       "published": "2026-12-09T15:00:00Z",
-       "published_ts": 1796828400.0,
-       "source": "ArtNews",
+       "title": "After a perilous year, heritage remains under fire across the Middle East and North Africa",
+       "link": "https://www.theartnewspaper.com/2026/12/10/after-a-perilous-year-heritage-remains-under-fire-across-the-middle-east-and-north-africa",
+       "summary": "There have been airstrikes in Iran and looting in Sudan, but the situation in Syria offers some hope",
+       "published": "2026-12-10T12:07:42Z",
+       "published_ts": 1796904462.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
-       "mena": false,
+       "mena": true,
        "needs_translation": false
       },
       {
-       "title": "Mark Leckey Selected to Represent Britain at 2028 Venice Biennale, Frank Miller, Legendary Comic-Book Creator, Has Died at 69, and More: Morning Links for December 9, 2026",
-       "link": "https://www.artnews.com/art-news/news/frank-miller-comic-book-creator-died-at-69-morning-links-1234810082/",
-       "summary": "Here's what we're reading this morning.",
-       "published": "2026-12-09T14:25:00Z",
-       "published_ts": 1796826300.0,
-       "source": "ArtNews",
+       "title": "Philadelphia’s Penn Museum unveils radical overhaul of its ancient Egypt displays",
+       "link": "https://www.theartnewspaper.com/2026/12/09/philadelphias-penn-museum-unveils-radical-overhaul-of-its-ancient-egypt-displays",
+       "summary": "As part of a part of broader, $62.3m project, University of Pennsylvania museum is transforming the galleries that show its 1,000-strong collection of Egyptian artefacts",
+       "published": "2026-12-09T15:51:57Z",
+       "published_ts": 1796831517.0,
+       "source": "The Art Newspaper",
        "category": "News & Market",
-       "mena": false,
+       "mena": true,
        "needs_translation": false
       }
      ]
@@ -117,8 +117,74 @@
      "site": "https://news.artnet.com/",
      "feed_url": "https://news.artnet.com/feed",
      "lang": "en",
-     "newest_ts": 1796834544.0,
+     "newest_ts": 1796932809.0,
      "items": [
+      {
+       "title": "2026 Turner Prize Goes to Simeon Barclay for ‘Atmospheric’ Spoken-Word Work",
+       "link": "https://news.artnet.com/art-world/turner-prize-2026-winner-simeon-barclay-2848144",
+       "summary": "Barclay's 60-minute spoken-word piece 'The Ruin' is a 'visceral journey' through post-industrial Britain.",
+       "published": "2026-12-10T20:00:09Z",
+       "published_ts": 1796932809.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Kenny Schachter Dishes on Miami Vices, Auction Action, and More",
+       "link": "https://news.artnet.com/art-world/kenny-schachter-art-basel-miami-beach-2-2847547",
+       "summary": "Pierre Chen is buying, Laurent Asscher is selling, Karmic allegations, and an upcoming birthday!",
+       "published": "2026-12-10T18:35:57Z",
+       "published_ts": 1796927757.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Michael Jackson ‘Thriller’ Jacket Sells for $13.3M",
+       "link": "https://news.artnet.com/artnet-bulletin/michael-jackson-thriller-jacket-sells-for-13-3m-2845479",
+       "summary": "Plus, the reclusive artist Peter Young has died at 86, Meow Wolf has a new project, and other art world matters.",
+       "published": "2026-12-10T14:52:57Z",
+       "published_ts": 1796914377.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Balkan? Erotic? Epic? The Meaning of Marina Abramović’s Sexual Magnum Opus at the Park Avenue Armory",
+       "link": "https://news.artnet.com/art-world/balkan-erotic-epic-review-2847613",
+       "summary": "At 80, the artist unveils a four-hour spectacle of folk ritual, nudity, and autobiography.",
+       "published": "2026-12-10T13:52:46Z",
+       "published_ts": 1796910766.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Turner Painting Makes $45.5M in London, a Record With a Big Asterisk",
+       "link": "https://news.artnet.com/market/jmw-turner-auction-record-2847316",
+       "summary": "The storied scene of Rome went for a landmark sum in 2014.",
+       "published": "2026-12-09T22:28:12Z",
+       "published_ts": 1796855292.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Ewe Won’t Believe What These Lalanne Sheep Just Sold For",
+       "link": "https://news.artnet.com/market/les-lalanne-auction-new-york-2847570",
+       "summary": "Designs by the whimsical French duo are smashing estimates left and right at auction.",
+       "published": "2026-12-09T20:23:15Z",
+       "published_ts": 1796847795.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Princess Diana’s ‘Revenge Dress’ Slays at $7.2M",
        "link": "https://news.artnet.com/market/princess-dianas-revenge-dress-auction-2847256",
@@ -140,166 +206,100 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
-      {
-       "title": "Mark Leckey to Rep Britain in Venice in 2028",
-       "link": "https://news.artnet.com/art-world/mark-leckey-venice-biennale-2847397",
-       "summary": "The club-culture chronicler and sometimes DJ follows Lubaina Himid, with his plans for the pavilion still under wraps.",
-       "published": "2026-12-09T14:38:18Z",
-       "published_ts": 1796827098.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Karpidas Jewels Rake in a Stunning $25M at Sotheby’s",
-       "link": "https://news.artnet.com/artnet-bulletin/karpidas-jewels-dec-9-2847337",
-       "summary": "Plus, comics art legend Frank Miller dies at 69, Bjarke Ingels's penthouse lists, and other art world matters.",
-       "published": "2026-12-09T11:00:22Z",
-       "published_ts": 1796814022.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "‘We’re Very, Very, Very Sorry’: Pioneer Works Will Give Away Palantir Party Money",
-       "link": "https://news.artnet.com/art-world/pioneer-works-palantir-2847131",
-       "summary": "Founder Dustin Yellin is on a media tour to win back the public.",
-       "published": "2026-12-08T22:59:08Z",
-       "published_ts": 1796770748.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Talk Tech to Me! At Miami Basel, Art Types and Digital Evangelists Collide",
-       "link": "https://news.artnet.com/art-world/zero-10-art-basel-miami-beach-2847186",
-       "summary": "'This is my purest form of expression,' says artist Parker Ito, who jumped into NFTs.",
-       "published": "2026-12-08T22:30:09Z",
-       "published_ts": 1796769009.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Oolite Arts Interim CEO on Building the Foundation for Miami’s Next Generation of Artists",
-       "link": "https://news.artnet.com/art-world/oolite-arts-interim-ceo-on-building-the-foundation-for-miamis-next-generation-of-artists-2846421",
-       "summary": "Ahead of a new campus, Marie Elena Angulo talks expanded residencies, new opportunities for curators and writers, and the institution’s long-term vision.",
-       "published": "2026-12-08T22:00:40Z",
-       "published_ts": 1796767240.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Photographer Speaks Out on Pioneer Works Clash With Palantir Employee",
-       "link": "https://news.artnet.com/artnet-bulletin/pioneer-works-palantir-party-mercenary-2846575",
-       "summary": "Plus, critics clash over LACMA's new building, a look at Marina Abramović's woo-woo side, and other art world matters.",
-       "published": "2026-12-08T17:59:01Z",
-       "published_ts": 1796752741.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
       }
      ]
     },
     {
-     "name": "The Art Newspaper",
-     "site": "https://www.theartnewspaper.com/",
-     "feed_url": "https://www.theartnewspaper.com/rss.xml",
+     "name": "ArtNews",
+     "site": "https://www.artnews.com/",
+     "feed_url": "https://www.artnews.com/feed/",
      "lang": "en",
-     "newest_ts": 1796831517.0,
+     "newest_ts": 1796932339.0,
      "items": [
       {
-       "title": "Philadelphia’s Penn Museum unveils radical overhaul of its ancient Egypt displays",
-       "link": "https://www.theartnewspaper.com/2026/12/09/philadelphias-penn-museum-unveils-radical-overhaul-of-its-ancient-egypt-displays",
-       "summary": "As part of a part of broader, $62.3m project, University of Pennsylvania museum is transforming the galleries that show its 1,000-strong collection of Egyptian artefacts",
-       "published": "2026-12-09T15:51:57Z",
-       "published_ts": 1796831517.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
-      },
-      {
-       "title": "A brush with… Ryan Gander—podcast",
-       "link": "https://www.theartnewspaper.com/2026/12/09/a-brush-with-ryan-gander-podcast",
-       "summary": "Ryan Gander talks to Ben Luke about his influences—from writers to musicians, and, of course, other artists—and the cultural experiences that have shaped his life and work",
-       "published": "2026-12-09T12:42:46Z",
-       "published_ts": 1796820166.0,
-       "source": "The Art Newspaper",
+       "title": "A Trump Official Says the State Department Is Ensuring ‘Artistic Excellence,’ Not DEI, Reigns at the National Gallery of Art",
+       "link": "https://www.artnews.com/art-news/news/trump-official-artistic-excellence-national-gallery-art-dei-1234810260/",
+       "summary": "The undersecretary of state for public diplomacy says that Marco Rubio delegated this project to her.",
+       "published": "2026-12-10T19:52:19Z",
+       "published_ts": 1796932339.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "What to look out for at Melbourne's NGV Triennial",
-       "link": "https://www.theartnewspaper.com/2026/12/09/what-to-look-out-for-at-melbournes-ngv-triennial",
-       "summary": "A range of media will be on show, from videos and a split-flap display to a porcelain tower and limestone benches",
-       "published": "2026-12-09T12:12:33Z",
-       "published_ts": 1796818353.0,
-       "source": "The Art Newspaper",
+       "title": "Pioneer Works’ Canceled Book Fair Rebrands as Playback, Secures New Venue in Red Hook",
+       "link": "https://www.artnews.com/art-news/news/pioneer-works-cancelled-book-fair-press-play-playback-1234810250/",
+       "summary": "Playback is being co-organized by the Vera List Center for Art and Politics at the New School.",
+       "published": "2026-12-10T19:39:19Z",
+       "published_ts": 1796931559.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Mark Leckey to represent Britain at the 2028 Venice Biennale",
-       "link": "https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
-       "summary": "The UK artist, known for his video and installation work, hails from a working-class family in northwest England and won the Turner Prize in 2008",
-       "published": "2026-12-09T11:55:23Z",
-       "published_ts": 1796817323.0,
-       "source": "The Art Newspaper",
+       "title": "Art Institute of Chicago Returns Looted Cambodian Bronze Linked to Trafficker Douglas Latchford",
+       "link": "https://www.artnews.com/art-news/news/art-institute-of-chicago-returns-looted-cambodian-bronze-1234810232/",
+       "summary": "The six-inch-tall bronze, which depicts the wrathful Buddhist deity Hevajra, was illegally removed from Cambodia in the 1990s.",
+       "published": "2026-12-10T19:28:18Z",
+       "published_ts": 1796930898.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Brooklyn arts centre will donate funds from Palantir party rental following uproar and event cancelations",
-       "link": "https://www.theartnewspaper.com/2026/12/08/pioneer-works-palantir-holiday-party-scandal-cancelations",
-       "summary": "Artists have pulled out of exhibitions and events at Pioneer Works following revelations that it hosted the data analytics and defence company’s holiday party",
-       "published": "2026-12-08T21:54:33Z",
-       "published_ts": 1796766873.0,
-       "source": "The Art Newspaper",
+       "title": "In National Gallery Show, Jan van Eyck Paints the Real Housewives of 15th-Century Bruges",
+       "link": "https://www.artnews.com/art-news/artists/jan-van-eyck-national-gallery-review-1234810233/",
+       "summary": "The artist's portraits rewrite the rules of portraiture painting, showing goldsmiths, artisans and craftsmen in the same light as nobility.",
+       "published": "2026-12-10T19:12:40Z",
+       "published_ts": 1796929960.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Antwerp museum housing world’s oldest printing presses—and dozens of works by Rubens—reopens after major renovation",
-       "link": "https://www.theartnewspaper.com/2026/12/08/antwerp-museum-housing-worlds-oldest-printing-pressesand-dozens-of-works-by-rubensreopens-after-major-renovation",
-       "summary": "The Unesco-listed Plantin-Moretus Museum occupies a former printing house that helped to spread artistic and scientific knowledge across Europe for three centuries",
-       "published": "2026-12-08T13:22:35Z",
-       "published_ts": 1796736155.0,
-       "source": "The Art Newspaper",
+       "title": "A Chilean Fashion Museum Is the Buyer of Princess Diana’s $7.2 M. ‘Revenge’ Dress",
+       "link": "https://www.artnews.com/art-news/news/chilean-fashion-museum-buyer-princess-diana-revenge-dress-1234810235/",
+       "summary": "The little black dress set a record on Wednesday for any item worn by the princess, and for any fashion garment at auction.",
+       "published": "2026-12-10T19:12:36Z",
+       "published_ts": 1796929956.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "The London Job: Banksy tribute to Michael Caine appears in Whitehall",
-       "link": "https://www.theartnewspaper.com/2026/12/08/banksy-tribute-to-michael-caine-appears-in-whitehall",
-       "summary": "The street artist debuted a new work in central London to commemorate the actor Michael Caine, who died last week",
-       "published": "2026-12-08T12:28:38Z",
-       "published_ts": 1796732918.0,
-       "source": "The Art Newspaper",
+       "title": "Spanish Contemporary Art Center to Close After 15 Years to Make Way for Government Offices",
+       "link": "https://www.artnews.com/art-news/news/palacio-quintanar-segovia-contemporary-art-center-closure-1234810226/",
+       "summary": "The closure follows an agreement between Spain’s conservative People’s Party and far-right Vox to repurpose the Segovia institution.",
+       "published": "2026-12-10T18:35:35Z",
+       "published_ts": 1796927735.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Sam Thorne to take on Camden Art Centre directorship",
-       "link": "https://www.theartnewspaper.com/2026/12/08/sam-thorne-to-take-on-camden-art-centre-directorship",
-       "summary": "Currently director general of Japan House London, Thorne will succeed Martin Clark, who is leaving the north London institution to lead Towner Eastbourne",
-       "published": "2026-12-08T12:05:42Z",
-       "published_ts": 1796731542.0,
-       "source": "The Art Newspaper",
+       "title": "Felix Art Fair Announces Exhibitors for 2027 Edition, Introduces Artist-Led Booths",
+       "link": "https://www.artnews.com/art-news/market/felix-art-fair-2027-exhibitor-list-1234810203/",
+       "summary": "The Los Angeles fair will introduce subsidized booths allowing artists to present their work independently of galleries.",
+       "published": "2026-12-10T15:59:22Z",
+       "published_ts": 1796918362.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Adebunmi Gbadebo’s Clay Vessels and Textured Paper Works Connect Back to the Land of Her Enslaved Ancestors",
+       "link": "https://www.artnews.com/art-news/artists/adebunmi-gbadebo-artist-profile-1234810182/",
+       "summary": "The Philadelphia-based artist was included in the 2026 Venice Biennale.",
+       "published": "2026-12-10T12:15:00Z",
+       "published_ts": 1796904900.0,
+       "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -311,14 +311,47 @@
      "site": "https://ocula.com/magazine/",
      "feed_url": "https://ocula.com/magazine/feed/",
      "lang": "en",
-     "newest_ts": 1796782836.0,
+     "newest_ts": 1796874848.0,
      "items": [
       {
+       "title": "Gazing Into the Abyss at Miami Art Week",
+       "link": "https://ocula.com/magazine/opinion/gazing-abyss-miami-art-week-2026-diva-corp-diary/",
+       "summary": "At Miami Art Week, anonymous art critic Diva Corp tries to find the honesty among the celebrity, controversy and content.",
+       "published": "2026-12-10T03:54:08Z",
+       "published_ts": 1796874848.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "‘The It Couple of the Art World’? David Letterman and Julia Roberts Create Art for New Museum Fundraiser",
+       "link": "https://ocula.com/magazine/art-news/david-letterman-julia-roberts-new-museum-auction/",
+       "summary": "The US talk‑show host and the Hollywood A‑lister threw paint off a tall building—now their canvas is being auctioned online to benefit the New York museum.",
+       "published": "2026-12-10T03:12:00Z",
+       "published_ts": 1796872320.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Are We Entering the ‘Flop Era’?",
+       "link": "https://ocula.com/magazine/opinion/-entering-the-flop-era-review-2026/",
+       "summary": "From failed blockbuster movies to empty political promises, 2026 has been a year of growing disenchantment with the whole idea of “hype”, says novelist and critic Huw Lemmey.",
+       "published": "2026-12-09T23:00:00Z",
+       "published_ts": 1796857200.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
        "title": "After Art Basel Miami Beach, a Crypto-Themed Performance Stunt Takes Out the Trash",
-       "link": "https://ocula.com/magazine/art-news/tktktk/",
+       "link": "https://ocula.com/magazine/art-news/miami-art-week-performance-trash-crypto/",
        "summary": "Miami Art Week’s “trashiest” event saw around 150 people trawling through a huge pile of rubbish in the hope of finding a wallet containing thousands of dollars’ worth of Bitcoin.",
-       "published": "2026-12-09T02:20:36Z",
-       "published_ts": 1796782836.0,
+       "published": "2026-12-09T02:20:00Z",
+       "published_ts": 1796782800.0,
        "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
@@ -367,39 +400,6 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
-      {
-       "title": "A Painting of the Cosmos Reminds Us That Space Has Always Been a Political Tool",
-       "link": "https://ocula.com/magazine/opinion/warburg-institute-night-maps-politics/",
-       "summary": "At the Warburg Institute, the 1929 painting Man Torn Between Scientific Analysis and His Fear of the Supernatural stages the battle between superstition and science.",
-       "published": "2026-12-07T00:00:06Z",
-       "published_ts": 1796601606.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "How Self-Optimisation Ruined Doing Nothing",
-       "link": "https://ocula.com/magazine/opinion/how-self-optimisation-ruined-doing-nothing/",
-       "summary": "The trend for “maxxing” health, fun and sleep reveals a deeper fear of the uncertainty of life.",
-       "published": "2026-12-06T18:00:00Z",
-       "published_ts": 1796580000.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Hayley Millar Baker: ‘I Look to the Land and the Landscape as a Living Entity’",
-       "link": "https://ocula.com/magazine/conversations/hayley-millar-baker-i-look-to-the-land/",
-       "summary": "The Melbourne‑based artist talks about the supernatural, family photographs, and the terrain of her native land.",
-       "published": "2026-12-05T18:00:06Z",
-       "published_ts": 1796493606.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
       }
      ]
     }
@@ -429,8 +429,19 @@
      "site": "https://canvasonline.com/",
      "feed_url": "https://canvasonline.com/feed/",
      "lang": "en",
-     "newest_ts": 1796727647.0,
+     "newest_ts": 1796883943.0,
      "items": [
+      {
+       "title": "Movement As a Way of Knowing: Group Show at Misk Art Institute",
+       "link": "https://canvasonline.com/movement-as-a-way-of-knowing-group-show-at-misk-art-institute/?utm_source=rss&utm_medium=rss&utm_campaign=movement-as-a-way-of-knowing-group-show-at-misk-art-institute",
+       "summary": "What do we pick up along the way? An object, a sound, a memory, perhaps...",
+       "published": "2026-12-10T06:25:43Z",
+       "published_ts": 1796883943.0,
+       "source": "Canvas",
+       "category": "MENA Magazines",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Riyadh Art Announces Major Public Art Commissions",
        "link": "https://canvasonline.com/riyadh-art-announces-major-public-art-commissions/?utm_source=rss&utm_medium=rss&utm_campaign=riyadh-art-announces-major-public-art-commissions",
@@ -503,17 +514,6 @@
        "summary": "The 13th SITE SANTA FE International Biennial has announced details for the 2027 edition, running...",
        "published": "2026-11-30T13:23:31Z",
        "published_ts": 1796045011.0,
-       "source": "Canvas",
-       "category": "MENA Magazines",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Hoor Al Qasimi Appointed Curator of Venice Art Biennale 2028",
-       "link": "https://canvasonline.com/hoor-al-qasimi-appointed-curator-of-venice-art-biennale-2028/?utm_source=rss&utm_medium=rss&utm_campaign=hoor-al-qasimi-appointed-curator-of-venice-art-biennale-2028",
-       "summary": "The Venice Biennale has announced the appointment of Hoor Al Qasimi as curator of its...",
-       "published": "2026-11-26T14:45:34Z",
-       "published_ts": 1795704334.0,
        "source": "Canvas",
        "category": "MENA Magazines",
        "mena": false,
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1896,
+     "age_days": 1897,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1896
+      "age_days": 1897
      }
     }
    ],
@@ -769,7 +769,7 @@
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 193,
+     "age_days": 195,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -780,7 +780,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 193
+      "age_days": 195
      }
     }
    ],
@@ -850,7 +850,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 273,
+     "age_days": 274,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -861,14 +861,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 273
+      "age_days": 274
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1051,
+     "age_days": 1052,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -879,7 +879,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1051
+      "age_days": 1052
      }
     }
    ],
@@ -1019,7 +1019,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2057,
+     "age_days": 2058,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1030,7 +1030,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2057
+      "age_days": 2058
      }
     }
    ],
@@ -1297,7 +1297,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1896 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1897 days old",
    "severity": "info"
   },
   {
@@ -1305,7 +1305,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 193 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 195 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1051 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1052 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 273 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 274 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2057 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2058 days old",
    "severity": "info"
   }
  ],
