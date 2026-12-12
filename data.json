@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:48:26.320719Z",
+ "generated_at": "2026-12-12T20:30:52.899797Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -20,8 +20,30 @@
      "site": "https://news.artnet.com/",
      "feed_url": "https://news.artnet.com/feed",
      "lang": "en",
-     "newest_ts": 1797023347.0,
+     "newest_ts": 1797032533.0,
      "items": [
+      {
+       "title": "Collectibles Earn Old Master Prices as Buyers Diversify",
+       "link": "https://news.artnet.com/market/collectibles-old-masters-prices-2848030",
+       "summary": "Princess Di’s ‘revenge dress’ made $7.2 million and a Cranach $6.3 million. Welcome to the new art market!",
+       "published": "2026-12-11T23:42:13Z",
+       "published_ts": 1797032533.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "LA Art Show 2027 Rethinks the Art Fair as a Place for Discovery, Dialogue, and Access",
+       "link": "https://news.artnet.com/art-world/la-art-show-2027-2847531",
+       "summary": "Entry-level collecting, a charity partnership, and exhibitions rooted in recovery position the 32nd edition as more than a marketplace.",
+       "published": "2026-12-11T22:00:49Z",
+       "published_ts": 1797026449.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Inside Our First Art Podcast Festival in Miami Beach",
        "link": "https://news.artnet.com/multimedia/artnet-airwaves-recap-2847481",
@@ -87,28 +109,6 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
-      {
-       "title": "After ‘Grave Misstep,’ Pioneer Works to Donate Palantir Cash to Two Nonprofits",
-       "link": "https://news.artnet.com/artnet-bulletin/pioneer-works-palantir-donation-2848441",
-       "summary": "Plus, the buyer of Princess Di's 'Revenge Dress' comes forward, beloved institutions take a break, and other art world matters.",
-       "published": "2026-12-11T08:30:57Z",
-       "published_ts": 1796977857.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Street Art Legend Lee Quiñones on the Myths and Mystique of Graffiti",
-       "link": "https://news.artnet.com/multimedia/street-art-legend-lee-quinones-on-the-myths-and-mystique-of-graffiti-2847532",
-       "summary": "This week, a special dispatch from Artnet Airwaves, our live event presented in partnership with Untitled Art, Miami Beach.",
-       "published": "2026-12-10T22:15:08Z",
-       "published_ts": 1796940908.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
       }
      ]
     },
@@ -117,10 +117,43 @@
      "site": "https://www.artnews.com/",
      "feed_url": "https://www.artnews.com/feed/",
      "lang": "en",
-     "newest_ts": 1797021223.0,
+     "newest_ts": 1797031325.0,
      "items": [
       {
-       "title": "Two Decades and a Dizzying Building Later, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
+       "title": "Stephen Shore Elucidates His Most ‘Unhinged’ Theory of Photography [Video]",
+       "link": "https://www.artnews.com/art-in-america/features/stephen-shore-unhinged-mental-image-nypl-1234810360/",
+       "summary": "“I’m sure there are some people who are too polite to say you’re nuts ” Shore told the audience.",
+       "published": "2026-12-11T23:22:05Z",
+       "published_ts": 1797031325.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Germany’s Federal Government Returns Nazi-Looted Drawing to Original Owners’ Heirs",
+       "link": "https://www.artnews.com/art-news/news/germany-returns-nazi-looted-drawing-to-heirs-berlin-dealer-1234810447/",
+       "summary": "The drawing’s original owner was forced to sell it during the Nazi era",
+       "published": "2026-12-11T23:00:10Z",
+       "published_ts": 1797030010.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Saber Falls Short at Sotheby’s Amid Doubts About Its Napoleon Attribution",
+       "link": "https://www.artnews.com/art-news/market/saber-sale-sothebys-doubts-napoleon-attribution-1234810452/",
+       "summary": "The auction house affirms Napoleon Bonaparte took the saber on the Battle of Marengo in 1800, but it sold for $3.4 million with fees, bellow a $5.39 million \"price upon request.\"",
+       "published": "2026-12-11T22:51:53Z",
+       "published_ts": 1797029513.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Finally Open After 20 Years, the Guggenheim Abu Dhabi Leaves Art to Visitors ‘On Their Own Terms’",
        "link": "https://www.artnews.com/art-news/reviews/guggenheim-abu-dhabi-review-frank-gehry-1234810348/",
        "summary": "The largest Guggenheim, designed by the late Frank Gehry, is finally open. Some of its art, including the work of its Emirati anchor, is left to fend for itself.",
        "published": "2026-12-11T20:33:43Z",
@@ -169,39 +202,6 @@
        "summary": "Democratic lawmakers are seeking records of foreign contributions to the performing arts center following revelations that it pitched access to administration officials as a benefit for wealthy donors.",
        "published": "2026-12-11T19:13:09Z",
        "published_ts": 1797016389.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Before the Palantir Party, Pioneer Works’s Dustin Yellin Spent a Decade Courting Silicon Valley",
-       "link": "https://www.artnews.com/art-news/news/palantir-party-pioneer-workss-dustin-yellin-silicon-valley-1234810385/",
-       "summary": "Yellin's bizarre recent interviews, and the Palantir blowback, have pushed the artist and Pioneer Works into the spotlight in a way unusual for both.",
-       "published": "2026-12-11T15:52:06Z",
-       "published_ts": 1797004326.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Lubaina Himid Installation Vandalized, Christie’s Closing 2026 with $8.6 B. Global Sales, Pierre-Olivier Costa Ousted from Marseille Museum, and More: Morning Links for December 11, 2026",
-       "link": "https://www.artnews.com/art-news/news/lubaina-himid-art-vandalized-pierre-olivier-costa-ousted-1234810352/",
-       "summary": "Here's what we're reading this morning.",
-       "published": "2026-12-11T15:30:00Z",
-       "published_ts": 1797003000.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The Memphis Art Museum Has Opened Its Remarkable New Herzog & de Meuron–Designed Home. It’s Time for a Visit.",
-       "link": "https://www.artnews.com/art-news/reviews/memphis-art-museum-new-campus-opening-1234810011/",
-       "summary": "The $222 million, 123,500-square-foot cultural campus greatly expands gallery and public space for the century-old institution.",
-       "published": "2026-12-11T13:45:00Z",
-       "published_ts": 1796996700.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
@@ -429,8 +429,19 @@
      "site": "https://canvasonline.com/",
      "feed_url": "https://canvasonline.com/feed/",
      "lang": "en",
-     "newest_ts": 1797010329.0,
+     "newest_ts": 1797080638.0,
      "items": [
+      {
+       "title": "Vivek Vilasini Announced as Recipient of the Richard Mille Art Prize 2026",
+       "link": "https://canvasonline.com/vivek-vilasini-announced-as-recipient-of-the-richard-mille-art-prize-2026/?utm_source=rss&utm_medium=rss&utm_campaign=vivek-vilasini-announced-as-recipient-of-the-richard-mille-art-prize-2026",
+       "summary": "Vivek Vilasini has been announced as the recipient of this year’s Richard Mille Art Prize....",
+       "published": "2026-12-12T13:03:58Z",
+       "published_ts": 1797080638.0,
+       "source": "Canvas",
+       "category": "MENA Magazines",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "AlMusalla Prize 2027 Jury Announced",
        "link": "https://canvasonline.com/almusalla-prize-2027-jury-announced/?utm_source=rss&utm_medium=rss&utm_campaign=almusalla-prize-2027-jury-announced",
@@ -503,17 +514,6 @@
        "summary": "To make art is to make room for life in all its contradictions, to embrace...",
        "published": "2026-12-04T08:41:50Z",
        "published_ts": 1796373710.0,
-       "source": "Canvas",
-       "category": "MENA Magazines",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Farah Al Qasimi and Sumayya Vally Receive 2026 Art Basel Gold Awards",
-       "link": "https://canvasonline.com/farah-al-qasimi-and-sumayya-vally-receive-2026-art-basel-gold-awards/?utm_source=rss&utm_medium=rss&utm_campaign=farah-al-qasimi-and-sumayya-vally-receive-2026-art-basel-gold-awards",
-       "summary": "Farah Al Qasimi and Sumayya Vally were announced as Gold Awardees for the 2026 Art...",
-       "published": "2026-12-04T07:16:07Z",
-       "published_ts": 1796368567.0,
        "source": "Canvas",
        "category": "MENA Magazines",
        "mena": false,
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1898,
+     "age_days": 1899,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1898
+      "age_days": 1899
      }
     }
    ],
@@ -769,7 +769,7 @@
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 196,
+     "age_days": 197,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -780,7 +780,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 196
+      "age_days": 197
      }
     }
    ],
@@ -850,7 +850,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 275,
+     "age_days": 276,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -861,14 +861,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 275
+      "age_days": 276
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1053,
+     "age_days": 1054,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -879,7 +879,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1053
+      "age_days": 1054
      }
     }
    ],
@@ -1019,7 +1019,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2059,
+     "age_days": 2060,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1030,7 +1030,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2059
+      "age_days": 2060
      }
     }
    ],
@@ -1275,8 +1275,8 @@
    "source": "MOJEH",
    "category": "MENA Magazines",
    "url": "https://mojeh.com/feed/",
-   "stage": "fetch",
-   "error": "HTTP 520 <none>"
+   "stage": "parse",
+   "error": "feed returned zero entries (SAXParseException: <unknown>:2:112: not well-formed (invalid token))"
   },
   {
    "source": "Honar Online",
@@ -1297,7 +1297,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1898 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1899 days old",
    "severity": "info"
   },
   {
@@ -1305,7 +1305,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 196 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 197 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1053 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1054 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 275 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 276 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2059 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2060 days old",
    "severity": "info"
   }
  ],
