@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:30:52.899797Z",
+ "generated_at": "2026-12-13T19:47:06.359050Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -15,6 +15,103 @@
    "name": "News & Market",
    "item_count": 32,
    "sources": [
+    {
+     "name": "Ocula Magazine",
+     "site": "https://ocula.com/magazine/",
+     "feed_url": "https://ocula.com/magazine/feed/",
+     "lang": "en",
+     "newest_ts": 1797098405.0,
+     "items": [
+      {
+       "title": "Leah Ke Yi Zheng: ‘I’m Drawn to the Tiny Parts of a Watch or Clock That Give Shape to Something Invisible’",
+       "link": "https://ocula.com/magazine/conversations/leah-ke-yi-zheng-im-drawn-to-/",
+       "summary": "In her first solo exhibition in China, Leah Ke Yi Zheng uses machines from the past to imagine the future.",
+       "published": "2026-12-12T18:00:05Z",
+       "published_ts": 1797098405.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Christie’s Reports Record $8.5 billion in Global Sales for 2026",
+       "link": "https://ocula.com/magazine/art-news/christies-global-sales-results-2026-record/",
+       "summary": "The auction house’s figures were boosted by big‑name artworks and single‑owner collections, plus more Gen Z bidders than ever.",
+       "published": "2026-12-11T05:06:38Z",
+       "published_ts": 1796965598.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The Year Poetry Became Fashionable (But Wasn’t It Always?)",
+       "link": "https://ocula.com/magazine/opinion/the-year-poetry-became-fashionable-2026/",
+       "summary": "This year, verse was read out at runway shows, “Poet‑Core” became high fashion and we all went to the cinema to see an adaptation of an epic poem. Lucy Mercer considers what was lost and gained in the process.",
+       "published": "2026-12-11T01:42:00Z",
+       "published_ts": 1796953320.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Painting Taiwan’s Highest Mountain at the E.Sun Art Awards",
+       "link": "https://ocula.com/magazine/partnerships/taiwans-esun-art-awards-2026/",
+       "summary": "A record number of international artists entered this year’s E.SUN Art Awards, which invite interpretation of the almost 4,000m‑high Yushan mountain.",
+       "published": "2026-12-10T18:00:05Z",
+       "published_ts": 1796925605.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Simeon Barclay’s Motorway Drive Becomes First Performance to Win the Turner Prize",
+       "link": "https://ocula.com/magazine/art-news/simeon-barclay-performance-wins-turner-prize-2026/",
+       "summary": "The Huddersfield‑based artist’s monologue was praised by the jury for its richness of language and atmospheric delivery.",
+       "published": "2026-12-10T08:18:00Z",
+       "published_ts": 1796890680.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Gazing Into the Abyss at Miami Art Week",
+       "link": "https://ocula.com/magazine/opinion/gazing-abyss-miami-art-week-2026-diva-corp-diary/",
+       "summary": "At Miami Art Week, anonymous art critic Diva Corp tries to find the honesty among the celebrity, controversy and content.",
+       "published": "2026-12-10T03:54:08Z",
+       "published_ts": 1796874848.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "‘The It Couple of the Art World’? David Letterman and Julia Roberts Create Art for New Museum Fundraiser",
+       "link": "https://ocula.com/magazine/art-news/david-letterman-julia-roberts-new-museum-auction/",
+       "summary": "The US talk‑show host and the Hollywood A‑lister threw paint off a tall building—now their canvas is being auctioned online to benefit the New York museum.",
+       "published": "2026-12-10T03:12:00Z",
+       "published_ts": 1796872320.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Are We Entering the ‘Flop Era’?",
+       "link": "https://ocula.com/magazine/opinion/-entering-the-flop-era-review-2026/",
+       "summary": "From failed blockbuster movies to empty political promises, 2026 has been a year of growing disenchantment with the whole idea of “hype”, says novelist and critic Huw Lemmey.",
+       "published": "2026-12-09T23:00:00Z",
+       "published_ts": 1796857200.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      }
+     ]
+    },
     {
      "name": "Artnet News",
      "site": "https://news.artnet.com/",
@@ -300,103 +397,6 @@
        "published": "2026-12-11T11:35:53Z",
        "published_ts": 1796988953.0,
        "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      }
-     ]
-    },
-    {
-     "name": "Ocula Magazine",
-     "site": "https://ocula.com/magazine/",
-     "feed_url": "https://ocula.com/magazine/feed/",
-     "lang": "en",
-     "newest_ts": 1796965598.0,
-     "items": [
-      {
-       "title": "Christie’s Reports Record $8.5 billion in Global Sales for 2026",
-       "link": "https://ocula.com/magazine/art-news/christies-global-sales-results-2026-record/",
-       "summary": "The auction house’s figures were boosted by big‑name artworks and single‑owner collections, plus more Gen Z bidders than ever.",
-       "published": "2026-12-11T05:06:38Z",
-       "published_ts": 1796965598.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The Year Poetry Became Fashionable (But Wasn’t It Always?)",
-       "link": "https://ocula.com/magazine/opinion/the-year-poetry-became-fashionable-2026/",
-       "summary": "This year, verse was read out at runway shows, “Poet‑Core” became high fashion and we all went to the cinema to see an adaptation of an epic poem. Lucy Mercer considers what was lost and gained in the process.",
-       "published": "2026-12-11T01:42:00Z",
-       "published_ts": 1796953320.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Painting Taiwan’s Highest Mountain at the E.Sun Art Awards",
-       "link": "https://ocula.com/magazine/partnerships/taiwans-esun-art-awards-2026/",
-       "summary": "A record number of international artists entered this year’s E.SUN Art Awards, which invite interpretation of the almost 4,000m‑high Yushan mountain.",
-       "published": "2026-12-10T18:00:05Z",
-       "published_ts": 1796925605.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Simeon Barclay’s Motorway Drive Becomes First Performance to Win the Turner Prize",
-       "link": "https://ocula.com/magazine/art-news/simeon-barclay-performance-wins-turner-prize-2026/",
-       "summary": "The Huddersfield‑based artist’s monologue was praised by the jury for its richness of language and atmospheric delivery.",
-       "published": "2026-12-10T08:18:00Z",
-       "published_ts": 1796890680.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Gazing Into the Abyss at Miami Art Week",
-       "link": "https://ocula.com/magazine/opinion/gazing-abyss-miami-art-week-2026-diva-corp-diary/",
-       "summary": "At Miami Art Week, anonymous art critic Diva Corp tries to find the honesty among the celebrity, controversy and content.",
-       "published": "2026-12-10T03:54:08Z",
-       "published_ts": 1796874848.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "‘The It Couple of the Art World’? David Letterman and Julia Roberts Create Art for New Museum Fundraiser",
-       "link": "https://ocula.com/magazine/art-news/david-letterman-julia-roberts-new-museum-auction/",
-       "summary": "The US talk‑show host and the Hollywood A‑lister threw paint off a tall building—now their canvas is being auctioned online to benefit the New York museum.",
-       "published": "2026-12-10T03:12:00Z",
-       "published_ts": 1796872320.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Are We Entering the ‘Flop Era’?",
-       "link": "https://ocula.com/magazine/opinion/-entering-the-flop-era-review-2026/",
-       "summary": "From failed blockbuster movies to empty political promises, 2026 has been a year of growing disenchantment with the whole idea of “hype”, says novelist and critic Huw Lemmey.",
-       "published": "2026-12-09T23:00:00Z",
-       "published_ts": 1796857200.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "After Art Basel Miami Beach, a Crypto-Themed Performance Stunt Takes Out the Trash",
-       "link": "https://ocula.com/magazine/art-news/miami-art-week-performance-trash-crypto/",
-       "summary": "Miami Art Week’s “trashiest” event saw around 150 people trawling through a huge pile of rubbish in the hope of finding a wallet containing thousands of dollars’ worth of Bitcoin.",
-       "published": "2026-12-09T02:20:00Z",
-       "published_ts": 1796782800.0,
-       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1899,
+     "age_days": 1900,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1899
+      "age_days": 1900
      }
     }
    ],
@@ -769,7 +769,7 @@
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 197,
+     "age_days": 198,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -780,7 +780,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 197
+      "age_days": 198
      }
     }
    ],
@@ -850,7 +850,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 276,
+     "age_days": 277,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -861,14 +861,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 276
+      "age_days": 277
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1054,
+     "age_days": 1055,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -879,7 +879,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1054
+      "age_days": 1055
      }
     }
    ],
@@ -1019,7 +1019,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2060,
+     "age_days": 2061,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1030,7 +1030,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2060
+      "age_days": 2061
      }
     }
    ],
@@ -1269,7 +1269,7 @@
    "category": "MENA Magazines",
    "url": "https://themarkaz.org/feed/",
    "stage": "fetch",
-   "error": "HTTP 429 Too Many Requests"
+   "error": "connection failed: timed out"
   },
   {
    "source": "MOJEH",
@@ -1297,7 +1297,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1899 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1900 days old",
    "severity": "info"
   },
   {
@@ -1305,7 +1305,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 197 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 198 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1054 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1055 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 276 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 277 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2060 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2061 days old",
    "severity": "info"
   }
  ],
