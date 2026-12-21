@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T10:39:30.038947Z",
+ "generated_at": "2026-12-21T12:46:10.014191Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
   "feeds_configured": 21,
   "feeds_with_items": 10,
-  "feeds_failed": 5,
-  "feeds_quiet": 6,
+  "feeds_failed": 4,
+  "feeds_quiet": 7,
   "manual_sources": 42,
   "items": 65
  },
@@ -16,12 +16,120 @@
    "item_count": 32,
    "sources": [
     {
+     "name": "Artnet News",
+     "site": "https://news.artnet.com/",
+     "feed_url": "https://news.artnet.com/feed",
+     "lang": "en",
+     "newest_ts": 1797855810.0,
+     "items": [
+      {
+       "title": "U.K. Museum Discovers Its Rossetti ‘Copy’ Is the Real Thing",
+       "link": "https://news.artnet.com/artnet-bulletin/rossetti-fitzwilliam-museum-2851708",
+       "summary": "Plus, a Nazi-looted work is reattributed and heads to Christie's, thousands of fake Picassos seized, and other art world matters.",
+       "published": "2026-12-21T12:23:30Z",
+       "published_ts": 1797855810.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "What’s Ahead for the Art Market in 2027?",
+       "link": "https://news.artnet.com/multimedia/art-market-minute-dec-21-2851701",
+       "summary": "Plus, thank you for 100 episodes!",
+       "published": "2026-12-21T09:22:14Z",
+       "published_ts": 1797844934.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Bianca Censori’s Robot Speaks! And More Juicy Art-World Gossip",
+       "link": "https://news.artnet.com/market/bianca-censori-lisa-schiff-michaels-wet-paint-2851024",
+       "summary": "Also in Wet Paint: Julian Schnabel and Louise Kugelberg are expecting, and a Lucien Smith sells big.",
+       "published": "2026-12-19T01:08:58Z",
+       "published_ts": 1797642538.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Guggenheim Museum Cuts 14 Percent of New York Staff After Abu Dhabi Opening",
+       "link": "https://news.artnet.com/art-world/guggenheim-museum-layoffs-2851395",
+       "summary": "The museum has been dogged by financial hardships, a report found, with its new Abu Dhabi outpost further siphoning resources.",
+       "published": "2026-12-18T19:37:29Z",
+       "published_ts": 1797622649.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "Phillips and Bonhams Post Billion-Dollar Year-End Results",
+       "link": "https://news.artnet.com/market/phillips-bonhams-2026-results-2851393",
+       "summary": "Plus, Art Dubai and Outsider Art Fair release 2027 exhibitor lists while William Griswold retires after 12 years at Cleveland Museum of Art.",
+       "published": "2026-12-18T19:18:11Z",
+       "published_ts": 1797621491.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": true,
+       "needs_translation": false
+      },
+      {
+       "title": "7 Artists Who Are Reimagining the Nude",
+       "link": "https://news.artnet.com/art-world/artnet-gallery-network-contemporary-nudes-2844000",
+       "summary": "These contemporary artists, all on the Artnet Gallery Network, are pushing the nude beyond its fraught history toward liberation, celebration, and pure form.",
+       "published": "2026-12-18T18:23:32Z",
+       "published_ts": 1797618212.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Think You Know Pop Art? A Singapore Blockbuster Reframes Its Global Reach",
+       "link": "https://news.artnet.com/art-world/national-gallery-of-singapore-pop-after-pop-exhibition-2851035",
+       "summary": "The National Gallery Singapore's major Pop art exhibition revisits the movement through a Southeast Asian lens.",
+       "published": "2026-12-18T14:35:29Z",
+       "published_ts": 1797604529.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Artist Donald Kaufman, Creator of Revered Paint Colors, Dies at 90",
+       "link": "https://news.artnet.com/artnet-bulletin/donald-kaufman-cafe-des-artistes-bulletin-dec-18-2851010",
+       "summary": "Plus, a Seoul museum looks at Korean artists in postwar Paris, and other art matters.",
+       "published": "2026-12-18T13:57:12Z",
+       "published_ts": 1797602232.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      }
+     ]
+    },
+    {
      "name": "ArtNews",
      "site": "https://www.artnews.com/",
      "feed_url": "https://www.artnews.com/feed/",
      "lang": "en",
-     "newest_ts": 1797760800.0,
+     "newest_ts": 1797847200.0,
      "items": [
+      {
+       "title": "Yayoi Kusama Was Extraordinarily Popular, But Her Contributions to Art History Are Still Overlooked",
+       "link": "https://www.artnews.com/art-in-america/columns/yayoi-kusama-appreciation-popular-overlooked-archive-1234811215/",
+       "summary": "She kept a meticulous archive that could change how we think about postwar art.",
+       "published": "2026-12-21T10:00:00Z",
+       "published_ts": 1797847200.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "John Berger’s Little-Known Art Takes Over Two Museums",
        "link": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
@@ -98,17 +206,6 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
-      {
-       "title": "Ancient Roman Art and Adolescence Star in One of the Year’s Great Films",
-       "link": "https://www.artnews.com/art-news/news/la-gradiva-ancient-roman-art-pompeii-1234811167/",
-       "summary": "La Gradiva features an array of French teens who visit Pompeii and other cultural sites in and near Naples.",
-       "published": "2026-12-18T16:50:17Z",
-       "published_ts": 1797612617.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
       }
      ]
     },
@@ -117,8 +214,19 @@
      "site": "https://ocula.com/magazine/",
      "feed_url": "https://ocula.com/magazine/feed/",
      "lang": "en",
-     "newest_ts": 1797750000.0,
+     "newest_ts": 1797836406.0,
      "items": [
+      {
+       "title": "In a Year Subsumed by Farce, Being an “Ethical Fool” Might Be the Best Way to Live",
+       "link": "https://ocula.com/magazine/opinion/year-in-review-farce-paige-bradley-ethical-fool/",
+       "summary": "The powerful seem incapable of learning from the past but are obsessed with betting on the future. The unpredictability of art offers an alternative, argues Paige K Bradley.",
+       "published": "2026-12-21T07:00:06Z",
+       "published_ts": 1797836406.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Arturo Kameya: ‘The Boundaries Between One Thing and Another Are Very Blurry’",
        "link": "https://ocula.com/magazine/conversations/arturo-kameya-a-bent-nail-fears-no-hammer/",
@@ -191,17 +299,6 @@
        "summary": "The atom has long fascinated artists, as reflected in an exhibition currently on show at the Centre de Cultura Contemporània de Barcelona.",
        "published": "2026-12-15T17:38:00Z",
        "published_ts": 1797356280.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Nan Goldin’s ‘Nationwide Street Gallery’ Rolls Out Across the UK",
-       "link": "https://ocula.com/magazine/art-news/nan-goldin-billboards-uk-hayward-gallery/",
-       "summary": "Eleven images from the US photographer’s current exhibition at the Hayward Gallery have been scaled up to billboard size and appear on advertising hoardings from Glasgow to Brighton.",
-       "published": "2026-12-15T15:28:00Z",
-       "published_ts": 1797348480.0,
        "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
@@ -305,103 +402,6 @@
        "needs_translation": false
       }
      ]
-    },
-    {
-     "name": "Artnet News",
-     "site": "https://news.artnet.com/",
-     "feed_url": "https://news.artnet.com/feed",
-     "lang": "en",
-     "newest_ts": 1797642538.0,
-     "items": [
-      {
-       "title": "Bianca Censori’s Robot Speaks! And More Juicy Art-World Gossip",
-       "link": "https://news.artnet.com/market/bianca-censori-lisa-schiff-michaels-wet-paint-2851024",
-       "summary": "Also in Wet Paint: Julian Schnabel and Louise Kugelberg are expecting, and a Lucien Smith sells big.",
-       "published": "2026-12-19T01:08:58Z",
-       "published_ts": 1797642538.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Guggenheim Museum Cuts 14 Percent of New York Staff After Abu Dhabi Opening",
-       "link": "https://news.artnet.com/art-world/guggenheim-museum-layoffs-2851395",
-       "summary": "The museum has been dogged by financial hardships, a report found, with its new Abu Dhabi outpost further siphoning resources.",
-       "published": "2026-12-18T19:37:29Z",
-       "published_ts": 1797622649.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
-      },
-      {
-       "title": "Phillips and Bonhams Post Billion-Dollar Year-End Results",
-       "link": "https://news.artnet.com/market/phillips-bonhams-2026-results-2851393",
-       "summary": "Plus, Art Dubai and Outsider Art Fair release 2027 exhibitor lists while William Griswold retires after 12 years at Cleveland Museum of Art.",
-       "published": "2026-12-18T19:18:11Z",
-       "published_ts": 1797621491.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
-      },
-      {
-       "title": "7 Artists Who Are Reimagining the Nude",
-       "link": "https://news.artnet.com/art-world/artnet-gallery-network-contemporary-nudes-2844000",
-       "summary": "These contemporary artists, all on the Artnet Gallery Network, are pushing the nude beyond its fraught history toward liberation, celebration, and pure form.",
-       "published": "2026-12-18T18:23:32Z",
-       "published_ts": 1797618212.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Think You Know Pop Art? A Singapore Blockbuster Reframes Its Global Reach",
-       "link": "https://news.artnet.com/art-world/national-gallery-of-singapore-pop-after-pop-exhibition-2851035",
-       "summary": "The National Gallery Singapore's major Pop art exhibition revisits the movement through a Southeast Asian lens.",
-       "published": "2026-12-18T14:35:29Z",
-       "published_ts": 1797604529.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Artist Donald Kaufman, Creator of Revered Paint Colors, Dies at 90",
-       "link": "https://news.artnet.com/artnet-bulletin/donald-kaufman-cafe-des-artistes-bulletin-dec-18-2851010",
-       "summary": "Plus, a Seoul museum looks at Korean artists in postwar Paris, and other art matters.",
-       "published": "2026-12-18T13:57:12Z",
-       "published_ts": 1797602232.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "‘Nota Bene’ Talks Shop With Collector-Influencer Jeff Magid",
-       "link": "https://news.artnet.com/multimedia/artnet-airwaves-nota-bene-2850792",
-       "summary": "Host Benjamin Godsill and Magid get candid at Artnet Airwaves about taste, trends, and buying art.",
-       "published": "2026-12-17T22:08:35Z",
-       "published_ts": 1797545315.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Lost for Decades, Storied Black Monochromes Resurface in New York",
-       "link": "https://news.artnet.com/art-world/beatriz-zamora-management-2846481",
-       "summary": "Beatriz Zamora's paintings have provoked violent reactions. At Management, they challenge staid art ideas.",
-       "published": "2026-12-17T20:03:27Z",
-       "published_ts": 1797537807.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      }
-     ]
     }
    ],
    "quiet_sources": [],
@@ -429,8 +429,19 @@
      "site": "https://canvasonline.com/",
      "feed_url": "https://canvasonline.com/feed/",
      "lang": "en",
-     "newest_ts": 1797594014.0,
+     "newest_ts": 1797847471.0,
      "items": [
+      {
+       "title": "Natasha Ginwala",
+       "link": "https://canvasonline.com/natasha-ginwala/?utm_source=rss&utm_medium=rss&utm_campaign=natasha-ginwala",
+       "summary": "Canvas: How did the concept for Himoya evolve? Natasha Ginwala: My initial research trip to...",
+       "published": "2026-12-21T10:04:31Z",
+       "published_ts": 1797847471.0,
+       "source": "Canvas",
+       "category": "MENA Magazines",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Across the Seas: Rubaiya Qatar 2026",
        "link": "https://canvasonline.com/across-the-seas-rubaiya-qatar-2026/?utm_source=rss&utm_medium=rss&utm_campaign=across-the-seas-rubaiya-qatar-2026",
@@ -503,17 +514,6 @@
        "summary": "Canvas: I’d like to begin with asking how you approach curating a collection show? Akis...",
        "published": "2026-12-15T10:46:35Z",
        "published_ts": 1797331595.0,
-       "source": "Canvas",
-       "category": "MENA Magazines",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Rights Like Thin Air: Banu Cennetoğlu at MassArt Art Museum",
-       "link": "https://canvasonline.com/rights-like-thin-air-banu-cennetoglu-at-massart-art-museum/?utm_source=rss&utm_medium=rss&utm_campaign=rights-like-thin-air-banu-cennetoglu-at-massart-art-museum",
-       "summary": "Rights are ephemeral – they are fickle, open-ended and may fleet in the blink of...",
-       "published": "2026-12-14T16:32:20Z",
-       "published_ts": 1797265940.0,
        "source": "Canvas",
        "category": "MENA Magazines",
        "mena": false,
@@ -694,10 +694,28 @@
    "sources": [],
    "quiet_sources": [
     {
+     "name": "Persbook Annual of Contemporary Art",
+     "site": "https://persbookart.com/",
+     "lang": "en",
+     "age_days": 740,
+     "item": {
+      "title": "«من اینجا هستم»ِ تمرینی برای مرکز زدایی | مهدیار جمشیدی و الهام پوریامهر",
+      "link": "https://persbookart.com/4015/mahdyarjamshidi/",
+      "summary": "گفتگوی سوم از سلسله نشست های سیزدهمین رویداد هنر معاصر پرسبوک: مهدیار جمشیدی و الهام پوریا مهر| «من اینجا هستم»ِ تمرینی برای مرکز زدایی| ساعت: ۱۹:۳۰| ۲۷ آبان ۱۴۰۳| گالری ایرانشهر، تهران | مهدیار جمشیدی، مدیر پنل و الهام پوریامهر کیوریتور پروژه (در گفتگوی اسکایپی) از دل‌مشغولی های تمرکز زدایی و مرکز گریزی در راستای…",
+      "published": "2024-12-10T19:11:44Z",
+      "published_ts": 1733857904.0,
+      "source": "Persbook Annual of Contemporary Art",
+      "category": "Iranian Art",
+      "mena": false,
+      "needs_translation": true,
+      "age_days": 740
+     }
+    },
+    {
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1907,
+     "age_days": 1908,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +726,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1907
+      "age_days": 1908
      }
     }
    ],
@@ -748,7 +766,7 @@
      "name": "Kamel Lazaar Foundation",
      "site": "https://www.kamellazaarfoundation.org/",
      "lang": "en",
-     "age_days": 185,
+     "age_days": 186,
      "item": {
       "title": "Where Memory Takes Place",
       "link": "https://www.kamellazaarfoundation.org/exhibtion/where-memory-takes-place",
@@ -759,14 +777,14 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 185
+      "age_days": 186
      }
     },
     {
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 204,
+     "age_days": 205,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -777,7 +795,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 204
+      "age_days": 205
      }
     }
    ],
@@ -847,7 +865,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 284,
+     "age_days": 285,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -858,14 +876,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 284
+      "age_days": 285
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1062,
+     "age_days": 1063,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -876,7 +894,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1062
+      "age_days": 1063
      }
     }
    ],
@@ -1016,7 +1034,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2068,
+     "age_days": 2069,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1027,7 +1045,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2068
+      "age_days": 2069
      }
     }
    ],
@@ -1297,15 +1315,16 @@
    "source": "Persbook Annual of Contemporary Art",
    "category": "Iranian Art",
    "url": "https://persbookart.com/feed/",
-   "stage": "parse",
-   "error": "feed returned zero entries (SAXParseException: <unknown>:2:10: not well-formed (invalid token))"
+   "stage": "window",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 740 days old",
+   "severity": "info"
   },
   {
    "source": "Iranian.com Arts & Culture",
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1907 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1908 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1332,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 204 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 205 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1340,7 @@
    "category": "North African Art",
    "url": "https://www.kamellazaarfoundation.org/rss.xml",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 185 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 186 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1348,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1062 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1063 days old",
    "severity": "info"
   },
   {
@@ -1337,7 +1356,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 284 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 285 days old",
    "severity": "info"
   },
   {
@@ -1345,7 +1364,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2068 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2069 days old",
    "severity": "info"
   }
  ],
@@ -1419,7 +1438,7 @@
   {
    "source": "Persbook Annual of Contemporary Art",
    "category": "Iranian Art",
-   "fetched": 0,
+   "fetched": 10,
    "kept": 0
   },
   {
