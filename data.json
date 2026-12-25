@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:12:51.195429Z",
+ "generated_at": "2026-12-25T11:59:24.037453Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -20,8 +20,19 @@
      "site": "https://www.theartnewspaper.com/",
      "feed_url": "https://www.theartnewspaper.com/rss.xml",
      "lang": "en",
-     "newest_ts": 1798109334.0,
+     "newest_ts": 1798144116.0,
      "items": [
+      {
+       "title": "Digital art in 2026 in six superlatives",
+       "link": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
+       "summary": "Looking back on some of the year’s best—and most eyebrow-raising—digital art projects",
+       "published": "2026-12-24T20:28:36Z",
+       "published_ts": 1798144116.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
        "link": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
@@ -98,14 +109,100 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
+      }
+     ]
+    },
+    {
+     "name": "Artnet News",
+     "site": "https://news.artnet.com/",
+     "feed_url": "https://news.artnet.com/feed",
+     "lang": "en",
+     "newest_ts": 1798137583.0,
+     "items": [
+      {
+       "title": "Pioneering Curator Stefano Rabolli Pansera to Depart as Bangkok Kunsthalle Director",
+       "link": "https://news.artnet.com/art-world/stefano-rabolli-pansera-bangkok-kunsthalle-2852502",
+       "summary": "The former Hauser & Wirth director is also leaving the Khao Yai Art Forest. ‘My time has come,’ he said.",
+       "published": "2026-12-24T18:39:43Z",
+       "published_ts": 1798137583.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
       },
       {
-       "title": "Ten of the best exhibitions of 2026 and one of the worst (spoiler, it was at Tate)",
-       "link": "https://www.theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst",
-       "summary": "From delirious diversity and transcendent cut-outs to ceilings that move and an exploration of queer domestic life—and much, much more",
-       "published": "2026-12-22T11:13:39Z",
-       "published_ts": 1797938019.0,
-       "source": "The Art Newspaper",
+       "title": "How the $835M Rockefeller Art Collection Started With an Insult",
+       "link": "https://news.artnet.com/art-world/art-bites-rockefeller-art-collection-2804211",
+       "summary": "After being mocked for their poor taste, the Rockefellers amassed one of the greatest art collections in modern history.",
+       "published": "2026-12-24T17:00:35Z",
+       "published_ts": 1798131635.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "200-Year-Old Crucifix Painting Found Hidden Behind Cortés Portrait",
+       "link": "https://news.artnet.com/art-world/gilcrease-museum-discovered-painting-2851359",
+       "summary": "Gilcrease Museum conservators uncovered the devotional painting ahead of the museum's March 2027 reopening.",
+       "published": "2026-12-24T12:00:21Z",
+       "published_ts": 1798113621.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The 10 Priciest Artworks Sold at Auction in 2026",
+       "link": "https://news.artnet.com/market/top-auction-lots-2026-2852100",
+       "summary": "From a record-setting Van Gogh to a long-hidden Monet—these lots dominated the auction block this year.",
+       "published": "2026-12-24T07:00:24Z",
+       "published_ts": 1798095624.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Original Painting Behind ‘Rock of Ages,’ a 19th-Century Viral Hit, Resurfaces",
+       "link": "https://news.artnet.com/art-world/rock-of-ages-painting-winter-show-2852462",
+       "summary": "Texas-based Gallery 19C has unearthed the earliest large-scale rendition of the image and will offer it next month at the Winter Show.",
+       "published": "2026-12-23T22:34:18Z",
+       "published_ts": 1798065258.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "‘NewCrits’ on Church, Tech, and Dragon Ball Z With Artist Emmanuel Louisnord Desir",
+       "link": "https://news.artnet.com/multimedia/artnet-airwaves-newcrits-2851025",
+       "summary": "The L.A.-based sculptor and painter digs into what makes him tick with host Ajay Kurian at Artnet Airwaves.",
+       "published": "2026-12-23T21:17:48Z",
+       "published_ts": 1798060668.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
+       "link": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
+       "summary": "After an infamous shove and a bitter divorce, Robert and Ethel Scull's art is scattered around the world.",
+       "published": "2026-12-23T20:04:12Z",
+       "published_ts": 1798056252.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "The 5 Most Downloaded Art Market Minute Episodes of 2026",
+       "link": "https://news.artnet.com/multimedia/art-market-minute-2026-top-5-2852039",
+       "summary": "From new fairs to gallery crises, here are the episodes listeners loved in 2026.",
+       "published": "2026-12-23T16:00:18Z",
+       "published_ts": 1798041618.0,
+       "source": "Artnet News",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -131,7 +228,7 @@
        "needs_translation": false
       },
       {
-       "title": "At the Frick, An Indigenous Intervention Goes Beyond Tired Tropes",
+       "title": "At the Frick, An “Indigenous Intervention” Goes Beyond Tired Tropes",
        "link": "https://www.artnews.com/art-in-america/aia-reviews/frick-kent-monkman-vermeer-1234811758/",
        "summary": "Kent Monkman’s campy paintings understand that identity is currency.",
        "published": "2026-12-24T10:00:00Z",
@@ -203,103 +300,6 @@
        "published": "2026-12-23T18:10:09Z",
        "published_ts": 1798049409.0,
        "source": "ArtNews",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      }
-     ]
-    },
-    {
-     "name": "Artnet News",
-     "site": "https://news.artnet.com/",
-     "feed_url": "https://news.artnet.com/feed",
-     "lang": "en",
-     "newest_ts": 1798095624.0,
-     "items": [
-      {
-       "title": "The 10 Priciest Artworks Sold at Auction in 2026",
-       "link": "https://news.artnet.com/market/top-auction-lots-2026-2852100",
-       "summary": "From a record-setting Van Gogh to a long-hidden Monet—these lots dominated the auction block this year.",
-       "published": "2026-12-24T07:00:24Z",
-       "published_ts": 1798095624.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Original Painting Behind ‘Rock of Ages,’ a 19th-Century Viral Hit, Resurfaces",
-       "link": "https://news.artnet.com/art-world/rock-of-ages-painting-winter-show-2852462",
-       "summary": "Texas-based Gallery 19C has unearthed the earliest large-scale rendition of the image and will offer it next month at the Winter Show.",
-       "published": "2026-12-23T22:34:18Z",
-       "published_ts": 1798065258.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "‘NewCrits’ on Church, Tech, and Dragon Ball Z With Artist Emmanuel Louisnord Desir",
-       "link": "https://news.artnet.com/multimedia/artnet-airwaves-newcrits-2851025",
-       "summary": "The L.A.-based sculptor and painter digs into what makes him tick with host Ajay Kurian at Artnet Airwaves.",
-       "published": "2026-12-23T21:17:48Z",
-       "published_ts": 1798060668.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The 1973 Scull Auction Changed the Art Market Forever. Where Did Its Treasures End Up?",
-       "link": "https://news.artnet.com/art-world/1973-scull-auction-judd-tully-2852133",
-       "summary": "After an infamous shove and a bitter divorce, Robert and Ethel Scull's art is scattered around the world.",
-       "published": "2026-12-23T20:04:12Z",
-       "published_ts": 1798056252.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The 5 Most Downloaded Art Market Minute Episodes of 2026",
-       "link": "https://news.artnet.com/multimedia/art-market-minute-2026-top-5-2852039",
-       "summary": "From new fairs to gallery crises, here are the episodes listeners loved in 2026.",
-       "published": "2026-12-23T16:00:18Z",
-       "published_ts": 1798041618.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "7 Artists You Need to Know in 2027",
-       "link": "https://news.artnet.com/art-world/artists-to-know-2027-2847639",
-       "summary": "Curators and advisors name the talents with major shows, commissions, and market momentum ahead.",
-       "published": "2026-12-23T15:13:31Z",
-       "published_ts": 1798038811.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Trump Eyes Historic Red Cross Building for ‘Library Museum’",
-       "link": "https://news.artnet.com/artnet-bulletin/trump-red-cross-building-dec-23-2852222",
-       "summary": "Plus, Clint Eastwood's preservationist streak, a crypt next to Marilyn Monroe is up for grabs, and other art world matters.",
-       "published": "2026-12-23T13:21:54Z",
-       "published_ts": 1798032114.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "How Two Jewish Artists Are Navigating the Post-October 7 World",
-       "link": "https://news.artnet.com/market/jewish-art-ruth-patir-joel-mesler-october-7-2849901",
-       "summary": "'When we get lemons, we don't just make lemonade,' one Jewish advocate says. 'We make a whole feast of it.'",
-       "published": "2026-12-22T22:13:30Z",
-       "published_ts": 1797977610.0,
-       "source": "Artnet News",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1911,
+     "age_days": 1912,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1911
+      "age_days": 1912
      }
     }
    ],
@@ -748,7 +748,7 @@
      "name": "Kamel Lazaar Foundation",
      "site": "https://www.kamellazaarfoundation.org/",
      "lang": "en",
-     "age_days": 189,
+     "age_days": 190,
      "item": {
       "title": "Where Memory Takes Place",
       "link": "https://www.kamellazaarfoundation.org/exhibtion/where-memory-takes-place",
@@ -759,14 +759,14 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 189
+      "age_days": 190
      }
     },
     {
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 208,
+     "age_days": 209,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -777,7 +777,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 208
+      "age_days": 209
      }
     }
    ],
@@ -847,7 +847,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 288,
+     "age_days": 289,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -858,14 +858,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 288
+      "age_days": 289
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1066,
+     "age_days": 1067,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -876,7 +876,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1066
+      "age_days": 1067
      }
     }
    ],
@@ -1016,7 +1016,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2072,
+     "age_days": 2073,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1027,7 +1027,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2072
+      "age_days": 2073
      }
     }
    ],
@@ -1305,7 +1305,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1911 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1912 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 208 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 209 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "North African Art",
    "url": "https://www.kamellazaarfoundation.org/rss.xml",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 189 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 190 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1066 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1067 days old",
    "severity": "info"
   },
   {
@@ -1337,7 +1337,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 288 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 289 days old",
    "severity": "info"
   },
   {
@@ -1345,7 +1345,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2072 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2073 days old",
    "severity": "info"
   }
  ],
