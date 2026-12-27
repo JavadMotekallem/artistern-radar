@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:30:28.893397Z",
+ "generated_at": "2026-12-27T11:38:57.005293Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -15,6 +15,103 @@
    "name": "News & Market",
    "item_count": 32,
    "sources": [
+    {
+     "name": "The Art Newspaper",
+     "site": "https://www.theartnewspaper.com/",
+     "feed_url": "https://www.theartnewspaper.com/rss.xml",
+     "lang": "en",
+     "newest_ts": 1798370029.0,
+     "items": [
+      {
+       "title": "Thawing permafrost puts Norwegian archipelago’s buried heritage at risk",
+       "link": "https://www.theartnewspaper.com/2026/12/27/thawing-permafrost-puts-norwegian-archipelagos-buried-heritage-at-risk",
+       "summary": "Climate change is being felt in Svalbard, where historic graves, preserved for hundreds of years in the icy conditions, are under threat",
+       "published": "2026-12-27T11:13:49Z",
+       "published_ts": 1798370029.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Digital art in 2026 in six superlatives",
+       "link": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
+       "summary": "Looking back on some of the year’s best—and most eyebrow-raising—digital art projects",
+       "published": "2026-12-24T20:28:36Z",
+       "published_ts": 1798144116.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
+       "link": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
+       "summary": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
+       "published": "2026-12-24T10:48:54Z",
+       "published_ts": 1798109334.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "New year, new books: five great art reads due for publication early 2027",
+       "link": "https://www.theartnewspaper.com/2026/12/24/new-year-new-books-five-great-art-reads-due-for-publication-early-2027",
+       "summary": "Our book reviews editor shares her selection, from El Anatsui via Edith Borger’s “lost studio” to a roll call of “unrepentant misogynists”",
+       "published": "2026-12-24T08:13:04Z",
+       "published_ts": 1798099984.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Big-name art projects land at New York’s new $4.2bn airport terminal",
+       "link": "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal",
+       "summary": "Large-scale installations and sculptures by artists including Barbara Kruger and Laure Prouvost are a feature of John F. Kennedy’s vast new Terminal 6",
+       "published": "2026-12-23T21:23:01Z",
+       "published_ts": 1798060981.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "London Mayor Sadiq Khan—a new British Museum trustee—calls for Parthenon Marbles sharing deal",
+       "link": "https://www.theartnewspaper.com/2026/12/23/london-mayor-sadiq-khana-new-british-museum-trusteecalls-for-parthenon-marbles-sharing-deal",
+       "summary": "The Labour politician, one of six new trustees, said that the UK and Greek governments need to 'find a way forward'",
+       "published": "2026-12-23T10:18:35Z",
+       "published_ts": 1798021115.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
+       "link": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
+       "summary": "The closure of the City Centre Motor Hotel, which has become a hub for the city's artistic community, underscores Vancouver’s growing shortage of affordable studio space",
+       "published": "2026-12-22T19:27:33Z",
+       "published_ts": 1797967653.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Comment | Censorship of art criticising Ice reflected a troubling trend in the US in 2026",
+       "link": "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
+       "summary": "From university galleries to high school art projects, fears of political and financial repercussions are increasingly dictating what art can be shown in the US",
+       "published": "2026-12-22T18:47:34Z",
+       "published_ts": 1797965254.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      }
+     ]
+    },
     {
      "name": "ArtNews",
      "site": "https://www.artnews.com/",
@@ -203,103 +300,6 @@
        "published": "2026-12-23T21:17:48Z",
        "published_ts": 1798060668.0,
        "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      }
-     ]
-    },
-    {
-     "name": "The Art Newspaper",
-     "site": "https://www.theartnewspaper.com/",
-     "feed_url": "https://www.theartnewspaper.com/rss.xml",
-     "lang": "en",
-     "newest_ts": 1798144116.0,
-     "items": [
-      {
-       "title": "Digital art in 2026 in six superlatives",
-       "link": "https://www.theartnewspaper.com/2026/12/24/digital-art-2026-six-superlatives",
-       "summary": "Looking back on some of the year’s best—and most eyebrow-raising—digital art projects",
-       "published": "2026-12-24T20:28:36Z",
-       "published_ts": 1798144116.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Was painting newly attributed to Dante Gabriel Rossetti a wedding gift to his muse?",
-       "link": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
-       "summary": "Fitzwilliam Museum says that a work considered a ‘copy’ after the Pre-Raphaelite master is an original",
-       "published": "2026-12-24T10:48:54Z",
-       "published_ts": 1798109334.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "New year, new books: five great art reads due for publication early 2027",
-       "link": "https://www.theartnewspaper.com/2026/12/24/new-year-new-books-five-great-art-reads-due-for-publication-early-2027",
-       "summary": "Our book reviews editor shares her selection, from El Anatsui via Edith Borger’s “lost studio” to a roll call of “unrepentant misogynists”",
-       "published": "2026-12-24T08:13:04Z",
-       "published_ts": 1798099984.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Big-name art projects land at New York’s new $4.2bn airport terminal",
-       "link": "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal",
-       "summary": "Large-scale installations and sculptures by artists including Barbara Kruger and Laure Prouvost are a feature of John F. Kennedy’s vast new Terminal 6",
-       "published": "2026-12-23T21:23:01Z",
-       "published_ts": 1798060981.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "London Mayor Sadiq Khan—a new British Museum trustee—calls for Parthenon Marbles sharing deal",
-       "link": "https://www.theartnewspaper.com/2026/12/23/london-mayor-sadiq-khana-new-british-museum-trusteecalls-for-parthenon-marbles-sharing-deal",
-       "summary": "The Labour politician, one of six new trustees, said that the UK and Greek governments need to 'find a way forward'",
-       "published": "2026-12-23T10:18:35Z",
-       "published_ts": 1798021115.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
-       "link": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
-       "summary": "The closure of the City Centre Motor Hotel, which has become a hub for the city's artistic community, underscores Vancouver’s growing shortage of affordable studio space",
-       "published": "2026-12-22T19:27:33Z",
-       "published_ts": 1797967653.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Comment | Censorship of art criticising Ice reflected a troubling trend in the US in 2026",
-       "link": "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
-       "summary": "From university galleries to high school art projects, fears of political and financial repercussions are increasingly dictating what art can be shown in the US",
-       "published": "2026-12-22T18:47:34Z",
-       "published_ts": 1797965254.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Nice’s contemporary art museum reopens following controversial redevelopment",
-       "link": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment",
-       "summary": "Mamac director discusses partial revamp amid criticism of renovation works",
-       "published": "2026-12-22T11:34:12Z",
-       "published_ts": 1797939252.0,
-       "source": "The Art Newspaper",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1913,
+     "age_days": 1914,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1913
+      "age_days": 1914
      }
     }
    ],
@@ -748,7 +748,7 @@
      "name": "Kamel Lazaar Foundation",
      "site": "https://www.kamellazaarfoundation.org/",
      "lang": "en",
-     "age_days": 191,
+     "age_days": 192,
      "item": {
       "title": "Where Memory Takes Place",
       "link": "https://www.kamellazaarfoundation.org/exhibtion/where-memory-takes-place",
@@ -759,14 +759,14 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 191
+      "age_days": 192
      }
     },
     {
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 210,
+     "age_days": 211,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -777,7 +777,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 210
+      "age_days": 211
      }
     }
    ],
@@ -847,7 +847,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 290,
+     "age_days": 291,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -858,14 +858,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 290
+      "age_days": 291
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1068,
+     "age_days": 1069,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -876,7 +876,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1068
+      "age_days": 1069
      }
     }
    ],
@@ -1016,7 +1016,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2074,
+     "age_days": 2075,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1027,7 +1027,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2074
+      "age_days": 2075
      }
     }
    ],
@@ -1305,7 +1305,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1913 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1914 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 210 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 211 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "North African Art",
    "url": "https://www.kamellazaarfoundation.org/rss.xml",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 191 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 192 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1068 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1069 days old",
    "severity": "info"
   },
   {
@@ -1337,7 +1337,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 290 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 291 days old",
    "severity": "info"
   },
   {
@@ -1345,7 +1345,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2074 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2075 days old",
    "severity": "info"
   }
  ],
