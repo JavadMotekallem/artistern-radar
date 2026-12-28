@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:38:57.005293Z",
+ "generated_at": "2026-12-28T13:58:57.755796Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
@@ -20,8 +20,30 @@
      "site": "https://www.theartnewspaper.com/",
      "feed_url": "https://www.theartnewspaper.com/rss.xml",
      "lang": "en",
-     "newest_ts": 1798370029.0,
+     "newest_ts": 1798451606.0,
      "items": [
+      {
+       "title": "The most exciting museum openings in 2027",
+       "link": "https://www.theartnewspaper.com/2026/12/28/the-most-exciting-museum-openings-in-2027",
+       "summary": "A new outpost of the Centre Pompidou, the long-awaited reopening of the Pergamon Museum and a new home for the world's biggest museum of the American West",
+       "published": "2026-12-28T09:53:26Z",
+       "published_ts": 1798451606.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Take three: a clutch of Jean-Michel Basquiat films in the pipeline",
+       "link": "https://www.theartnewspaper.com/2026/12/27/take-three-a-clutch-of-jean-michel-basquiat-films-are-in-the-pipeline",
+       "summary": "A Netflix documentary has been released while the rapper Kid Cudi plans to make a film about the influential late artist",
+       "published": "2026-12-27T11:46:14Z",
+       "published_ts": 1798371974.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Thawing permafrost puts Norwegian archipelago’s buried heritage at risk",
        "link": "https://www.theartnewspaper.com/2026/12/27/thawing-permafrost-puts-norwegian-archipelagos-buried-heritage-at-risk",
@@ -87,25 +109,100 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
+      }
+     ]
+    },
+    {
+     "name": "Ocula Magazine",
+     "site": "https://ocula.com/magazine/",
+     "feed_url": "https://ocula.com/magazine/feed/",
+     "lang": "en",
+     "newest_ts": 1798441206.0,
+     "items": [
       {
-       "title": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
-       "link": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
-       "summary": "The closure of the City Centre Motor Hotel, which has become a hub for the city's artistic community, underscores Vancouver’s growing shortage of affordable studio space",
-       "published": "2026-12-22T19:27:33Z",
-       "published_ts": 1797967653.0,
-       "source": "The Art Newspaper",
+       "title": "Queering the Family Album",
+       "link": "https://ocula.com/magazine/opinion/liu-hsing-yu-bangkok-art-biennale-2026/",
+       "summary": "Liu Hsing‑Yu’s installation at the Bangkok Art Biennale juxtaposes a binary‑defying couple against traditional religious ideas of moral retribution.",
+       "published": "2026-12-28T07:00:06Z",
+       "published_ts": 1798441206.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Comment | Censorship of art criticising Ice reflected a troubling trend in the US in 2026",
-       "link": "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
-       "summary": "From university galleries to high school art projects, fears of political and financial repercussions are increasingly dictating what art can be shown in the US",
-       "published": "2026-12-22T18:47:34Z",
-       "published_ts": 1797965254.0,
-       "source": "The Art Newspaper",
+       "title": "In 2027, Fondazione Prada Will Celebrate Cindy Sherman and Wes Anderson",
+       "link": "https://ocula.com/magazine/art-news/fondazione-prada-cindy-sherman-anderson-2027/",
+       "summary": "The Milan‑based institution will present a survey of Sherman’s work curated by several surprising names, including John Waters and Judith Butler.",
+       "published": "2026-12-23T15:22:31Z",
+       "published_ts": 1798039351.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "In a New York City Cathedral, Guadalupe Maravilla Has Created a Sanctuary for Collective Care",
+       "link": "https://ocula.com/magazine/art-news/new-york-cathedral-guadalupe-maravilla-care/",
+       "summary": "The Salvadorean American artist describes his installation as a “healing instrument”, which also offers community outreach activities during the festive period.",
+       "published": "2026-12-22T14:51:00Z",
+       "published_ts": 1797951060.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "A Plastic Cake and the Joy of Fake Christmas",
+       "link": "https://ocula.com/magazine/opinion/a-plastic-cake-reveals-the-joy-of-fake-christmas/",
+       "summary": "A museum tableau of a middle‑class Twelfth Night uncovered a desire in Rosa Lyster for the unreal.",
+       "published": "2026-12-22T11:48:00Z",
+       "published_ts": 1797940080.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Hat’s Showbusiness: ‘Home Alone’ Beanie Fails to Hit Low Estimate",
+       "link": "https://ocula.com/magazine/art-news/sothebys-auction-hat-home-alone-kevin/",
+       "summary": "The knitted hat worn by Macaulay Culkin in the 1990 festive favourite recently went under the hammer at Sotheby’s in New York City.",
+       "published": "2026-12-21T17:04:43Z",
+       "published_ts": 1797872683.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Enter Through the Museum Gift Shop",
+       "link": "https://ocula.com/magazine/opinion/museum-gift-shop-december-2026/",
+       "summary": "How did we end up with Frida Kahlo skateboards and Tom of Finland doormats?",
+       "published": "2026-12-21T14:25:41Z",
+       "published_ts": 1797863141.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Why Being an “Ethical Fool” Might Be the Best Way to Live",
+       "link": "https://ocula.com/magazine/opinion/year-in-review-farce-paige-bradley-ethical-fool/",
+       "summary": "The year in farce: The powerful seem incapable of learning from the past but are obsessed with betting on the future. The unpredictability of art offers an alternative, argues Paige K Bradley.",
+       "published": "2026-12-21T07:00:00Z",
+       "published_ts": 1797836400.0,
+       "source": "Ocula Magazine",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "Arturo Kameya: ‘The Boundaries Between One Thing and Another Are Very Blurry’",
+       "link": "https://ocula.com/magazine/conversations/arturo-kameya-a-bent-nail-fears-no-hammer/",
+       "summary": "The Peruvian artist talks politics, internet cafés, dogs and digital dust.",
+       "published": "2026-12-20T07:00:00Z",
+       "published_ts": 1797750000.0,
+       "source": "Ocula Magazine",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
@@ -302,103 +399,6 @@
        "source": "Artnet News",
        "category": "News & Market",
        "mena": false,
-       "needs_translation": false
-      }
-     ]
-    },
-    {
-     "name": "Ocula Magazine",
-     "site": "https://ocula.com/magazine/",
-     "feed_url": "https://ocula.com/magazine/feed/",
-     "lang": "en",
-     "newest_ts": 1798039351.0,
-     "items": [
-      {
-       "title": "In 2027, Fondazione Prada Will Celebrate Cindy Sherman and Wes Anderson",
-       "link": "https://ocula.com/magazine/art-news/fondazione-prada-cindy-sherman-anderson-2027/",
-       "summary": "The Milan‑based institution will present a survey of Sherman’s work curated by several surprising names, including John Waters and Judith Butler.",
-       "published": "2026-12-23T15:22:31Z",
-       "published_ts": 1798039351.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "In a New York City Cathedral, Guadalupe Maravilla Has Created a Sanctuary for Collective Care",
-       "link": "https://ocula.com/magazine/art-news/new-york-cathedral-guadalupe-maravilla-care/",
-       "summary": "The Salvadorean American artist describes his installation as a “healing instrument”, which also offers community outreach activities during the festive period.",
-       "published": "2026-12-22T14:51:00Z",
-       "published_ts": 1797951060.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "A Plastic Cake and the Joy of Fake Christmas",
-       "link": "https://ocula.com/magazine/opinion/a-plastic-cake-reveals-the-joy-of-fake-christmas/",
-       "summary": "A museum tableau of a middle‑class Twelfth Night uncovered a desire in Rosa Lyster for the unreal.",
-       "published": "2026-12-22T11:48:00Z",
-       "published_ts": 1797940080.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Hat’s Showbusiness: ‘Home Alone’ Beanie Fails to Hit Low Estimate",
-       "link": "https://ocula.com/magazine/art-news/sothebys-auction-hat-home-alone-kevin/",
-       "summary": "The knitted hat worn by Macaulay Culkin in the 1990 festive favourite recently went under the hammer at Sotheby’s in New York City.",
-       "published": "2026-12-21T17:04:43Z",
-       "published_ts": 1797872683.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Enter Through the Museum Gift Shop",
-       "link": "https://ocula.com/magazine/opinion/museum-gift-shop-december-2026/",
-       "summary": "How did we end up with Frida Kahlo skateboards and Tom of Finland doormats?",
-       "published": "2026-12-21T14:25:41Z",
-       "published_ts": 1797863141.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Why Being an “Ethical Fool” Might Be the Best Way to Live",
-       "link": "https://ocula.com/magazine/opinion/year-in-review-farce-paige-bradley-ethical-fool/",
-       "summary": "The year in farce: The powerful seem incapable of learning from the past but are obsessed with betting on the future. The unpredictability of art offers an alternative, argues Paige K Bradley.",
-       "published": "2026-12-21T07:00:00Z",
-       "published_ts": 1797836400.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "Arturo Kameya: ‘The Boundaries Between One Thing and Another Are Very Blurry’",
-       "link": "https://ocula.com/magazine/conversations/arturo-kameya-a-bent-nail-fears-no-hammer/",
-       "summary": "The Peruvian artist talks politics, internet cafés, dogs and digital dust.",
-       "published": "2026-12-20T07:00:00Z",
-       "published_ts": 1797750000.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "With a New Gallery Finance Model, Art Dubai Is ‘Planning with Confidence’ for 2027",
-       "link": "https://ocula.com/magazine/art-news/new-gallery-finance-model-art-dubai-2027/",
-       "summary": "As the fair enters its third decade, its risk‑reducing gallery participation programme reflects challenging international realities, including the ongoing war in the region.",
-       "published": "2026-12-18T15:37:00Z",
-       "published_ts": 1797608220.0,
-       "source": "Ocula Magazine",
-       "category": "News & Market",
-       "mena": true,
        "needs_translation": false
       }
      ]
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1914,
+     "age_days": 1915,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1914
+      "age_days": 1915
      }
     }
    ],
@@ -748,7 +748,7 @@
      "name": "Kamel Lazaar Foundation",
      "site": "https://www.kamellazaarfoundation.org/",
      "lang": "en",
-     "age_days": 192,
+     "age_days": 193,
      "item": {
       "title": "Where Memory Takes Place",
       "link": "https://www.kamellazaarfoundation.org/exhibtion/where-memory-takes-place",
@@ -759,14 +759,14 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 192
+      "age_days": 193
      }
     },
     {
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 211,
+     "age_days": 212,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -777,7 +777,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 211
+      "age_days": 212
      }
     }
    ],
@@ -847,7 +847,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 291,
+     "age_days": 292,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -858,14 +858,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 291
+      "age_days": 292
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1069,
+     "age_days": 1070,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -876,7 +876,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1069
+      "age_days": 1070
      }
     }
    ],
@@ -1016,7 +1016,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2075,
+     "age_days": 2076,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1027,7 +1027,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2075
+      "age_days": 2076
      }
     }
    ],
@@ -1305,7 +1305,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1914 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1915 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1313,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 211 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 212 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1321,7 @@
    "category": "North African Art",
    "url": "https://www.kamellazaarfoundation.org/rss.xml",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 192 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 193 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1329,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1069 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1070 days old",
    "severity": "info"
   },
   {
@@ -1337,7 +1337,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 291 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 292 days old",
    "severity": "info"
   },
   {
@@ -1345,7 +1345,7 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2075 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2076 days old",
    "severity": "info"
   }
  ],
