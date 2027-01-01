@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-31T12:55:34.643163Z",
+ "generated_at": "2027-01-01T13:28:07.574797Z",
  "window_days": 180,
  "max_items_per_feed": 8,
  "totals": {
   "feeds_configured": 21,
-  "feeds_with_items": 10,
-  "feeds_failed": 5,
+  "feeds_with_items": 9,
+  "feeds_failed": 6,
   "feeds_quiet": 6,
   "manual_sources": 42,
-  "items": 65
+  "items": 64
  },
  "categories": [
   {
@@ -20,91 +20,91 @@
      "site": "https://www.artnews.com/",
      "feed_url": "https://www.artnews.com/feed/",
      "lang": "en",
-     "newest_ts": 1798719120.0,
+     "newest_ts": 1798808400.0,
      "items": [
       {
-       "title": "The Top 10 ARTnews Stories of 2026",
-       "link": "https://www.artnews.com/list/art-news/news/top-artnews-stories-2026-most-read-1234811987/",
-       "summary": "From a Jeffrey Epstein guide to a Josh Kline Q&A, these are the articles you loved the most.",
-       "published": "2026-12-31T12:12:00Z",
-       "published_ts": 1798719120.0,
+       "title": "Works by Salvador Dalí, Diego Rivera, Frida Kahlo, and More Have Officially Entered the Public Domain",
+       "link": "https://www.artnews.com/list/art-news/news/public-domain-2027-artworks-1234812374/",
+       "summary": "Rio de Janeiro's Christ the Redeemer sculpture also joined alongside them.",
+       "published": "2027-01-01T13:00:00Z",
+       "published_ts": 1798808400.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Gwangju Biennale Foundation Dismisses President over Taiwan Pavilion Controversy",
-       "link": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
-       "summary": "His ouster has intensified artists' demands for transparency in the Biennale's decision-making.",
-       "published": "2026-12-30T21:26:55Z",
-       "published_ts": 1798666015.0,
+       "title": "In Lawsuit, Pennsylvania Gallery Accused of Aiding Warhol Forgery Scam Says It’s the Victim",
+       "link": "https://www.artnews.com/art-news/news/warhol-forgery-scam-dane-fine-art-lawsuit-leslie-roberts-1234812423/",
+       "summary": "Dane Fine Art accused a sentenced Miami dealer of defamation.",
+       "published": "2026-12-31T20:19:52Z",
+       "published_ts": 1798748392.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "2026 Was the Year Conspiracies Came to Museums",
-       "link": "https://www.artnews.com/art-news/news/2026-the-year-conspiracy-came-to-the-museum-1234812090/",
-       "summary": "Conspiracists, activists, and the president all wanted the same thing: institutional authority.",
-       "published": "2026-12-30T21:02:19Z",
-       "published_ts": 1798664539.0,
+       "title": "Construction of Dog Park in Japan May Have Harmed Paleolithic Archaeological Site",
+       "link": "https://www.artnews.com/art-news/news/dog-park-archaeological-site-japan-1234812412/",
+       "summary": "Tools excavated there have been estimated to be about 42,300 years old.",
+       "published": "2026-12-31T18:54:33Z",
+       "published_ts": 1798743273.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Sharjah Museum Reopens, Art Central’s Curators, and More: Industry Moves for December 30, 2026",
-       "link": "https://www.artnews.com/art-news/market/sharjah-museum-reopens-art-centrals-curators-industry-moves-1234812153/",
-       "summary": "Happy (Almost) New Year! Here's who's moving and shaking in the art world this week.",
-       "published": "2026-12-30T20:53:39Z",
-       "published_ts": 1798664019.0,
-       "source": "ArtNews",
-       "category": "News & Market",
-       "mena": true,
-       "needs_translation": false
-      },
-      {
-       "title": "Love, but Verify: What the Art Market Recovery Really Looked Like in 2026",
-       "link": "https://www.artnews.com/art-news/market/2026-what-the-art-market-recovery-really-looked-like-1234812145/",
-       "summary": "After several years of hand-wringing, there are legitimate reasons to feel good about the art business again.",
-       "published": "2026-12-30T20:49:21Z",
-       "published_ts": 1798663761.0,
+       "title": "Frank Gaard, ‘Sado-Picturist’ Artist Who Tested Taboos, Dies at 82",
+       "link": "https://www.artnews.com/art-news/news/frank-gaard-artist-dead-1234812066/",
+       "summary": "His Artpolice magazine amassed him a cult following.",
+       "published": "2026-12-31T15:57:27Z",
+       "published_ts": 1798732647.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Irving Norman’s Tragically Timeless M.F.I. Complex Graces the Cover of Our Latest Issue",
-       "link": "https://www.artnews.com/art-in-america/interviews/irving-norman-talia-heiman-san-jose-museum-of-art-1234812084/",
-       "summary": "The painting is on view at the San Jose Museum of Art.",
-       "published": "2026-12-30T20:24:28Z",
-       "published_ts": 1798662268.0,
+       "title": "Turner Prize–Winning Artist Nnena Kalu Receives Damehood in the UK",
+       "link": "https://www.artnews.com/art-news/news/nnena-kalu-damehood-new-year-honours-1234812379/",
+       "summary": "She won the 2025 prize for swirling abstract drawings and cocoon-like sculptures bound with VHS tape.",
+       "published": "2026-12-31T15:54:53Z",
+       "published_ts": 1798732493.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "6 Significant Album Covers by Artists in 2026",
-       "link": "https://www.artnews.com/list/art-news/news/album-covers-by-artists-1234812001/",
-       "summary": "See good ones for Sunn O))), Kurt Vile, Space Afrika, The Strokes, Hildur Guðnadóttir, and Interpol.",
-       "published": "2026-12-30T19:42:38Z",
-       "published_ts": 1798659758.0,
+       "title": "In Memoriam 2026: Notable Artists, Dealers, Curators, and Collectors Who Died This Year",
+       "link": "https://www.artnews.com/list/art-news/news/in-memoriam-2026-notable-artists-dealers-curators-collectors-1234812031/",
+       "summary": "This year, our list includes the famous and the not-so-famous, insiders and outsiders, those who had long careers and those whose lives were cut tragically short",
+       "published": "2026-12-31T15:00:00Z",
+       "published_ts": 1798729200.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
       },
       {
-       "title": "Saatchi Gallery Reports More Than $4.6 M. in Losses in 2025 Amid Financial ‘Uncertainty’",
-       "link": "https://www.artnews.com/art-news/news/saatchi-gallery-reports-loss-2025-financial-uncertainty-1234811958/",
-       "summary": "An auditor warned that the gallery’s debts and declining income may hinder \"the company’s ability to continue.\"",
-       "published": "2026-12-30T17:56:51Z",
-       "published_ts": 1798653411.0,
+       "title": "2027 Preview: 20 Museum Openings, Art Exhibitions, and Biennials to Look Forward To",
+       "link": "https://www.artnews.com/list/art-news/news/2027-art-preview-openings-exhibitions-biennials-1234811624/",
+       "summary": "Documenta leads the offerings.",
+       "published": "2026-12-31T14:30:00Z",
+       "published_ts": 1798727400.0,
+       "source": "ArtNews",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "In 2026, Museums, Galleries, and Publications Explored the Breadth of Latinx Art",
+       "link": "https://www.artnews.com/list/art-news/news/latinx-art-2026-year-in-review-1234811823/",
+       "summary": "This year has been as robust as ever in terms of Latinx art offerings.",
+       "published": "2026-12-31T14:00:00Z",
+       "published_ts": 1798725600.0,
        "source": "ArtNews",
        "category": "News & Market",
        "mena": false,
@@ -117,8 +117,19 @@
      "site": "https://www.theartnewspaper.com/",
      "feed_url": "https://www.theartnewspaper.com/rss.xml",
      "lang": "en",
-     "newest_ts": 1798714680.0,
+     "newest_ts": 1798801940.0,
      "items": [
+      {
+       "title": "Our pick of the shows to see in the world's great art cities in 2027",
+       "link": "https://www.theartnewspaper.com/2027/01/01/our-pick-of-the-shows-to-see-in-the-worlds-great-art-cities-in-2027",
+       "summary": "The exhibitions to visit in Paris, London, New York, Bogotá and Toronto",
+       "published": "2027-01-01T11:12:20Z",
+       "published_ts": 1798801940.0,
+       "source": "The Art Newspaper",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "Art fairs in 2027: Art Cologne moves venue while Prague gets its first major contemporary art fair",
        "link": "https://www.theartnewspaper.com/2026/12/31/art-fairs-in-2027-art-cologne-moves-venue-while-prague-gets-its-first-major-contemporary-art-fair",
@@ -195,17 +206,6 @@
        "category": "News & Market",
        "mena": false,
        "needs_translation": false
-      },
-      {
-       "title": "What can we expect from the art market in 2027?",
-       "link": "https://www.theartnewspaper.com/2026/12/29/what-can-we-expect-from-the-art-market-in-2027",
-       "summary": "From more consolidation to the demise of the private view, here are some key predictions for the coming year",
-       "published": "2026-12-29T10:30:24Z",
-       "published_ts": 1798540224.0,
-       "source": "The Art Newspaper",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
       }
      ]
     },
@@ -214,8 +214,30 @@
      "site": "https://news.artnet.com/",
      "feed_url": "https://news.artnet.com/feed",
      "lang": "en",
-     "newest_ts": 1798673093.0,
+     "newest_ts": 1798700440.0,
      "items": [
+      {
+       "title": "20 U.S. Museum Shows We Can’t Wait to See in 2027",
+       "link": "https://news.artnet.com/art-world/museum-shows-to-see-usa-2027-2835023",
+       "summary": "From a blockbuster Caravaggio retrospective to a KAWS extravaganza in the park.",
+       "published": "2026-12-31T07:00:40Z",
+       "published_ts": 1798700440.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
+      {
+       "title": "When Jeff Koons Met Salvador Dalí",
+       "link": "https://news.artnet.com/art-world/art-bites-jeff-koons-salvador-dali-2803405",
+       "summary": "In his teenage years, the American artist rang up Dalí at New York's St. Regis Hotel, asking to hang out. To his surprise, Dalí agreed.",
+       "published": "2026-12-31T05:00:39Z",
+       "published_ts": 1798693239.0,
+       "source": "Artnet News",
+       "category": "News & Market",
+       "mena": false,
+       "needs_translation": false
+      },
       {
        "title": "The Indian Atelier Behind Couture’s Biggest Names Is Becoming an Art-World Power Player",
        "link": "https://news.artnet.com/art-world/chanakya-atelier-school-craft-art-2852728",
@@ -277,28 +299,6 @@
        "summary": "When the economy shrinks and times get tough, people seek out small, affordable luxury items like lipstick, the collector found.",
        "published": "2026-12-29T07:00:57Z",
        "published_ts": 1798527657.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "The Stars Align: Our Favorite Celebrity Art Encounters of 2026",
-       "link": "https://news.artnet.com/art-world/celebrities-art-interviews-2026-2829367",
-       "summary": "From Jack White to Lucy Liu—here are the stars we caught up with in 2026.",
-       "published": "2026-12-29T07:00:27Z",
-       "published_ts": 1798527627.0,
-       "source": "Artnet News",
-       "category": "News & Market",
-       "mena": false,
-       "needs_translation": false
-      },
-      {
-       "title": "15 Museum Shows and Biennials to See in Asia in 2027",
-       "link": "https://news.artnet.com/art-world/art-museum-shows-in-asia-2027-2850624",
-       "summary": "Two of them you can actually see right now.",
-       "published": "2026-12-29T07:00:11Z",
-       "published_ts": 1798527611.0,
        "source": "Artnet News",
        "category": "News & Market",
        "mena": false,
@@ -697,7 +697,7 @@
      "name": "Iranian.com Arts & Culture",
      "site": "https://iranian.com/",
      "lang": "en",
-     "age_days": 1918,
+     "age_days": 1919,
      "item": {
       "title": "We’re back",
       "link": "https://iranian.com/2021/09/29/were-back/",
@@ -708,7 +708,7 @@
       "category": "Iranian Art",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1918
+      "age_days": 1919
      }
     }
    ],
@@ -748,7 +748,7 @@
      "name": "Kamel Lazaar Foundation",
      "site": "https://www.kamellazaarfoundation.org/",
      "lang": "en",
-     "age_days": 196,
+     "age_days": 197,
      "item": {
       "title": "Where Memory Takes Place",
       "link": "https://www.kamellazaarfoundation.org/exhibtion/where-memory-takes-place",
@@ -759,14 +759,14 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 196
+      "age_days": 197
      }
     },
     {
      "name": "1-54 Contemporary African Art Fair",
      "site": "https://www.1-54.com/",
      "lang": "en",
-     "age_days": 215,
+     "age_days": 216,
      "item": {
       "title": "Building a Collection: The Art of Collecting African & Diasporic Art (With Subash Chulani)",
       "link": "https://www.1-54.com/building-a-collection-the-art-of-collecting-african-diasporic-art-with-subash-chulani/",
@@ -777,7 +777,7 @@
       "category": "North African Art",
       "mena": false,
       "needs_translation": false,
-      "age_days": 215
+      "age_days": 216
      }
     }
    ],
@@ -847,7 +847,7 @@
      "name": "Barjeel Art Foundation",
      "site": "https://www.barjeelartfoundation.org/",
      "lang": "en",
-     "age_days": 295,
+     "age_days": 296,
      "item": {
       "title": "Palestinian Family",
       "link": "https://www.barjeelartfoundation.org/collection/palestinian-family/",
@@ -858,14 +858,14 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 295
+      "age_days": 296
      }
     },
     {
      "name": "Institut du Monde Arabe",
      "site": "https://www.imarabe.org/",
      "lang": "fr",
-     "age_days": 1073,
+     "age_days": 1074,
      "item": {
       "title": "Étienne Dinet, passions algériennes",
       "link": "https://www.imarabe.org/fr/agenda/expositions-musee/etienne-dinet-passions-algeriennes",
@@ -876,7 +876,7 @@
       "category": "Museums & Institutions",
       "mena": true,
       "needs_translation": false,
-      "age_days": 1073
+      "age_days": 1074
      }
     }
    ],
@@ -1016,7 +1016,7 @@
      "name": "Art Dubai",
      "site": "https://www.artdubai.ae/",
      "lang": "en",
-     "age_days": 2079,
+     "age_days": 2080,
      "item": {
       "title": "Art Dubai 2021 leads the way back to normality",
       "link": "https://www.artdubai.ae/art-dubai-2021-leads-the-way-back-to-normality/",
@@ -1027,7 +1027,7 @@
       "category": "Fairs & Events",
       "mena": true,
       "needs_translation": false,
-      "age_days": 2079
+      "age_days": 2080
      }
     }
    ],
@@ -1072,7 +1072,7 @@
   },
   {
    "name": "Foundations, Research & Archives",
-   "item_count": 5,
+   "item_count": 4,
    "sources": [
     {
      "name": "Delfina Foundation",
@@ -1123,26 +1123,6 @@
        "source": "Delfina Foundation",
        "category": "Foundations, Research & Archives",
        "mena": false,
-       "needs_translation": false
-      }
-     ]
-    },
-    {
-     "name": "AMCA",
-     "site": "https://amcainternational.org/",
-     "feed_url": "https://amcainternational.org/feed/",
-     "lang": "en",
-     "newest_ts": 1791368956.0,
-     "items": [
-      {
-       "title": "CFP: THE 2027 RHONDA A. SAAD PRIZE FOR BEST PAPER IN MODERN AND CONTEMPORARY ARAB ART",
-       "link": "https://amcainternational.org/cfp-the-2027-rhonda-a-saad-prize-for-best-paper-in-modern-and-contemporary-arab-art/",
-       "summary": "AMCA is currently accepting submissions for the 2027 Rhonda A. Saad Prize for Best Paper in Modern and Contemporary Arab Art.",
-       "published": "2026-10-07T10:29:16Z",
-       "published_ts": 1791368956.0,
-       "source": "AMCA",
-       "category": "Foundations, Research & Archives",
-       "mena": true,
        "needs_translation": false
       }
      ]
@@ -1305,7 +1285,7 @@
    "category": "Iranian Art",
    "url": "https://iranian.com/feed/",
    "stage": "window",
-   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1918 days old",
+   "error": "feed OK (15 entries) but nothing published in the last 180 days; newest is 1919 days old",
    "severity": "info"
   },
   {
@@ -1313,7 +1293,7 @@
    "category": "North African Art",
    "url": "https://www.1-54.com/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 215 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 216 days old",
    "severity": "info"
   },
   {
@@ -1321,7 +1301,7 @@
    "category": "North African Art",
    "url": "https://www.kamellazaarfoundation.org/rss.xml",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 196 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 197 days old",
    "severity": "info"
   },
   {
@@ -1329,7 +1309,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.imarabe.org/fr/rss.xml",
    "stage": "window",
-   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1073 days old",
+   "error": "feed OK (3 entries) but nothing published in the last 180 days; newest is 1074 days old",
    "severity": "info"
   },
   {
@@ -1337,7 +1317,7 @@
    "category": "Museums & Institutions",
    "url": "https://www.barjeelartfoundation.org/feed/",
    "stage": "window",
-   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 295 days old",
+   "error": "feed OK (10 entries) but nothing published in the last 180 days; newest is 296 days old",
    "severity": "info"
   },
   {
@@ -1345,8 +1325,15 @@
    "category": "Fairs & Events",
    "url": "https://www.artdubai.ae/feed/",
    "stage": "window",
-   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2079 days old",
+   "error": "feed OK (1 entries) but nothing published in the last 180 days; newest is 2080 days old",
    "severity": "info"
+  },
+  {
+   "source": "AMCA",
+   "category": "Foundations, Research & Archives",
+   "url": "https://amcainternational.org/feed/",
+   "stage": "fetch",
+   "error": "connection failed: timed out"
   }
  ],
  "stats": [
@@ -1467,8 +1454,8 @@
   {
    "source": "AMCA",
    "category": "Foundations, Research & Archives",
-   "fetched": 1,
-   "kept": 1
+   "fetched": 0,
+   "kept": 0
   },
   {
    "source": "Ottoman History Podcast",
